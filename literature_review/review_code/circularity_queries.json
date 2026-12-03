@@ -1,0 +1,6 @@
+{
+ "circular_analysis": "\"circular analysis\"[Title/Abstract] OR \"double dipping\"[Title/Abstract]",
+ "data_leakage_neuro": "\"data leakage\"[Title/Abstract] AND (neuroimaging OR MRI OR fMRI OR brain)",
+ "leakage_ml": "leakage[Title] AND (machine learning[Title/Abstract] OR prediction[Title/Abstract])",
+ "featsel_bias": "\"feature selection\"[Title/Abstract] AND bias[Title/Abstract] AND cross-validation[Title/Abstract]"
+}

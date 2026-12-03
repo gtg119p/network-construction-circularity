@@ -1,0 +1,18 @@
+{
+ "date": "2026-09-26",
+ "decision": "Defining network nodes from the whole sample (e.g. group ICA or a sample-derived parcellation) counts as network construction.",
+ "decided_by": "author",
+ "effect_on_current_counts": {
+  "flagged": {
+   "A": 23,
+   "B": 58,
+   "of_which_node_definition": 24
+  },
+  "control": {
+   "A": 0,
+   "B": 1,
+   "of_which_node_definition": 1
+  }
+ },
+ "note": "Counts computed from verification_summary.csv, separately for the 116 flagged studies and the 40-study random control sample of unflagged studies."
+}

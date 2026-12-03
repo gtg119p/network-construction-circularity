@@ -1,0 +1,1538 @@
+{
+ "14604446": {
+  "source": "pmc",
+  "chars": 41066,
+  "usable": true
+ },
+ "15113409": {
+  "source": "pmc",
+  "chars": 26366,
+  "usable": true
+ },
+ "15702197": {
+  "source": null,
+  "chars": 0,
+  "usable": false,
+  "reason": "not accessible through the author's library"
+ },
+ "15905277": {
+  "source": "author_library_download",
+  "chars": 43045,
+  "usable": true,
+  "pages": 7,
+  "title_match": 1.0
+ },
+ "16113770": {
+  "source": null,
+  "chars": 0,
+  "usable": false,
+  "reason": "not accessible through the author's library"
+ },
+ "16187507": {
+  "source": "author_library_download",
+  "chars": 5675,
+  "usable": true,
+  "pages": 2,
+  "title_match": 1.0
+ },
+ "16494071": {
+  "source": "author_library_download",
+  "chars": 11710,
+  "usable": true,
+  "pages": 3,
+  "title_match": 1.0
+ },
+ "19200394": {
+  "source": "pmc",
+  "chars": 59963,
+  "usable": true
+ },
+ "19396166": {
+  "source": "pmc",
+  "chars": 26555,
+  "usable": true
+ },
+ "19458774": {
+  "source": "pmc",
+  "chars": 42140,
+  "usable": true
+ },
+ "19828085": {
+  "source": "pmc",
+  "chars": 27634,
+  "usable": true
+ },
+ "20571517": {
+  "source": "author_library_download",
+  "chars": 45684,
+  "usable": true,
+  "pages": 7,
+  "title_match": 1.0
+ },
+ "20599621": {
+  "source": "pmc",
+  "chars": 41247,
+  "usable": true
+ },
+ "22617636": {
+  "source": "author_library_download",
+  "chars": 28264,
+  "usable": true,
+  "pages": 6,
+  "title_match": 1.0
+ },
+ "22724295": {
+  "source": null,
+  "chars": 0,
+  "usable": false,
+  "reason": "not accessible through the author's library"
+ },
+ "23484214": {
+  "source": "pmc",
+  "chars": 25497,
+  "usable": true
+ },
+ "23751976": {
+  "source": "author_library_download",
+  "chars": 67168,
+  "usable": true,
+  "pages": 11,
+  "title_match": 1.0
+ },
+ "24737927": {
+  "source": "pmc",
+  "chars": 32959,
+  "usable": true
+ },
+ "24967636": {
+  "source": "pmc",
+  "chars": 47571,
+  "usable": true
+ },
+ "25243408": {
+  "source": "pmc",
+  "chars": 45018,
+  "usable": true
+ },
+ "26162136": {
+  "source": "author_library_download",
+  "chars": 66667,
+  "usable": true,
+  "pages": 11,
+  "title_match": 1.0
+ },
+ "26409749": {
+  "source": "author_library_download",
+  "chars": 126756,
+  "usable": true,
+  "pages": 22,
+  "title_match": 1.0
+ },
+ "26656656": {
+  "source": "pmc",
+  "chars": 19003,
+  "usable": true
+ },
+ "26674595": {
+  "source": "author_library_download",
+  "chars": 48988,
+  "usable": true,
+  "pages": 9,
+  "title_match": 1.0
+ },
+ "27044803": {
+  "source": "author_library_download",
+  "chars": 23070,
+  "usable": true,
+  "pages": 4,
+  "title_match": 1.0
+ },
+ "27322778": {
+  "source": "pmc",
+  "chars": 47155,
+  "usable": true
+ },
+ "27824584": {
+  "source": "author_library_download",
+  "chars": 84516,
+  "usable": true,
+  "pages": 15,
+  "title_match": 1.0
+ },
+ "27924867": {
+  "source": "pmc",
+  "chars": 40638,
+  "usable": true
+ },
+ "28234631": {
+  "source": "author_library_download",
+  "chars": 48207,
+  "usable": true,
+  "pages": 16,
+  "title_match": 1.0
+ },
+ "29512494": {
+  "source": "author_library_download",
+  "chars": 66314,
+  "usable": true,
+  "pages": 14,
+  "title_match": 1.0
+ },
+ "29782487": {
+  "source": "pmc",
+  "chars": 64065,
+  "usable": true
+ },
+ "30064848": {
+  "source": "pmc",
+  "chars": 26288,
+  "usable": true
+ },
+ "30236139": {
+  "source": "pmc",
+  "chars": 82042,
+  "usable": true
+ },
+ "30372648": {
+  "source": null,
+  "chars": 0,
+  "usable": false,
+  "reason": "not accessible through the author's library"
+ },
+ "30441643": {
+  "source": "author_library_download",
+  "chars": 31092,
+  "usable": true,
+  "pages": 6,
+  "title_match": 1.0
+ },
+ "30665012": {
+  "source": "unpaywall",
+  "chars": 62418,
+  "usable": true
+ },
+ "31011228": {
+  "source": "unpaywall",
+  "chars": 17140,
+  "usable": true
+ },
+ "31123959": {
+  "source": "author_library_download",
+  "chars": 57086,
+  "usable": true,
+  "pages": 14,
+  "title_match": 1.0
+ },
+ "31314250": {
+  "source": "unpaywall",
+  "chars": 43661,
+  "usable": true
+ },
+ "31448207": {
+  "source": "author_library_download",
+  "chars": 46244,
+  "usable": true,
+  "pages": 13,
+  "title_match": 1.0
+ },
+ "31678119": {
+  "source": "pmc",
+  "chars": 9873,
+  "usable": true
+ },
+ "31697686": {
+  "source": "pmc",
+  "chars": 47742,
+  "usable": true
+ },
+ "31734524": {
+  "source": "pmc",
+  "chars": 32115,
+  "usable": true
+ },
+ "31824982": {
+  "source": "author_library_download",
+  "chars": 52667,
+  "usable": true,
+  "pages": 14,
+  "title_match": 1.0
+ },
+ "32078554": {
+  "source": "author_library_download",
+  "chars": 11221,
+  "usable": true,
+  "pages": 2,
+  "title_match": 1.0
+ },
+ "32246035": {
+  "source": "pmc",
+  "chars": 28346,
+  "usable": true
+ },
+ "32311598": {
+  "source": "pmc",
+  "chars": 27330,
+  "usable": true
+ },
+ "32417716": {
+  "source": "unpaywall",
+  "chars": 183907,
+  "usable": true
+ },
+ "32671340": {
+  "source": "pmc",
+  "chars": 42166,
+  "usable": true
+ },
+ "32842937": {
+  "source": null,
+  "chars": 0,
+  "usable": false,
+  "reason": "not accessible through the author's library"
+ },
+ "33093842": {
+  "source": "pmc",
+  "chars": 36301,
+  "usable": true
+ },
+ "33245691": {
+  "source": "pmc",
+  "chars": 23320,
+  "usable": true
+ },
+ "33267482": {
+  "source": "pmc",
+  "chars": 20875,
+  "usable": true
+ },
+ "33570496": {
+  "source": "pmc",
+  "chars": 8844,
+  "usable": true
+ },
+ "33846489": {
+  "source": "pmc",
+  "chars": 15825,
+  "usable": true
+ },
+ "34025952": {
+  "source": "pmc",
+  "chars": 36591,
+  "usable": true
+ },
+ "34035933": {
+  "source": "pmc",
+  "chars": 83291,
+  "usable": true
+ },
+ "34121998": {
+  "source": "pmc",
+  "chars": 43243,
+  "usable": true
+ },
+ "34337652": {
+  "source": "author_library_download",
+  "chars": 80902,
+  "usable": true,
+  "pages": 17,
+  "title_match": 1.0
+ },
+ "34744829": {
+  "source": "pmc",
+  "chars": 19665,
+  "usable": true
+ },
+ "34799630": {
+  "source": "pmc",
+  "chars": 35273,
+  "usable": true
+ },
+ "34817740": {
+  "source": "pmc",
+  "chars": 21729,
+  "usable": true
+ },
+ "35369905": {
+  "source": "author_library_download",
+  "chars": 7098,
+  "usable": true,
+  "pages": 2,
+  "title_match": 1.0
+ },
+ "35398507": {
+  "source": "author_library_download",
+  "chars": 70912,
+  "usable": true,
+  "pages": 15,
+  "title_match": 1.0
+ },
+ "35483271": {
+  "source": "author_library_download",
+  "chars": 67045,
+  "usable": true,
+  "pages": 11,
+  "title_match": 1.0
+ },
+ "35587827": {
+  "source": "crossref_tdm",
+  "chars": 47102,
+  "usable": true
+ },
+ "35619770": {
+  "source": "pmc",
+  "chars": 19293,
+  "usable": true
+ },
+ "35626570": {
+  "source": "pmc",
+  "chars": 40553,
+  "usable": true
+ },
+ "35719314": {
+  "source": "pmc",
+  "chars": 9628,
+  "usable": true
+ },
+ "35970472": {
+  "source": "pmc",
+  "chars": 43479,
+  "usable": true
+ },
+ "36046934": {
+  "source": "pmc",
+  "chars": 17058,
+  "usable": true
+ },
+ "36341804": {
+  "source": "author_library_download",
+  "chars": 49466,
+  "usable": true,
+  "pages": 7,
+  "title_match": 1.0
+ },
+ "36561835": {
+  "source": "pmc",
+  "chars": 43795,
+  "usable": true
+ },
+ "36590098": {
+  "source": "pmc",
+  "chars": 28617,
+  "usable": true
+ },
+ "36814932": {
+  "source": "pmc",
+  "chars": 55262,
+  "usable": true
+ },
+ "36908068": {
+  "source": "unpaywall",
+  "chars": 56100,
+  "usable": true
+ },
+ "36972410": {
+  "source": "author_library_download",
+  "chars": 72963,
+  "usable": true,
+  "pages": 13,
+  "title_match": 1.0
+ },
+ "37108236": {
+  "source": "pmc",
+  "chars": 34137,
+  "usable": true
+ },
+ "37113250": {
+  "source": "pmc",
+  "chars": 14835,
+  "usable": true
+ },
+ "37442115": {
+  "source": "unpaywall",
+  "chars": 141672,
+  "usable": true
+ },
+ "37442141": {
+  "source": "author_library_download",
+  "chars": 39226,
+  "usable": true,
+  "pages": 10,
+  "title_match": 1.0
+ },
+ "37444479": {
+  "source": "pmc",
+  "chars": 36797,
+  "usable": true
+ },
+ "37478329": {
+  "source": "pmc",
+  "chars": 11155,
+  "usable": true
+ },
+ "37528205": {
+  "source": "author_library_download",
+  "chars": 20179,
+  "usable": true,
+  "pages": 3,
+  "title_match": 1.0
+ },
+ "37546812": {
+  "source": "pmc",
+  "chars": 45693,
+  "usable": true
+ },
+ "37576121": {
+  "source": "pmc",
+  "chars": 16043,
+  "usable": true
+ },
+ "37577698": {
+  "source": "pmc",
+  "chars": 55492,
+  "usable": true
+ },
+ "37669138": {
+  "source": "author_library_download",
+  "chars": 30497,
+  "usable": true,
+  "pages": 7,
+  "title_match": 1.0
+ },
+ "37720327": {
+  "source": "pmc",
+  "chars": 42288,
+  "usable": true
+ },
+ "37776368": {
+  "source": "pmc",
+  "chars": 43710,
+  "usable": true
+ },
+ "37789047": {
+  "source": "pmc",
+  "chars": 20364,
+  "usable": true
+ },
+ "37976328": {
+  "source": "pmc",
+  "chars": 66600,
+  "usable": true
+ },
+ "37988512": {
+  "source": "unpaywall",
+  "chars": 70711,
+  "usable": true
+ },
+ "38006422": {
+  "source": "pmc",
+  "chars": 31584,
+  "usable": true
+ },
+ "38012283": {
+  "source": "unpaywall",
+  "chars": 91973,
+  "usable": true
+ },
+ "38098102": {
+  "source": "pmc",
+  "chars": 30309,
+  "usable": true
+ },
+ "38185786": {
+  "source": "pmc",
+  "chars": 23306,
+  "usable": true
+ },
+ "38204455": {
+  "source": "pmc",
+  "chars": 56143,
+  "usable": true
+ },
+ "38212349": {
+  "source": "pmc",
+  "chars": 42754,
+  "usable": true
+ },
+ "38234740": {
+  "source": "pmc",
+  "chars": 54002,
+  "usable": true
+ },
+ "38263181": {
+  "source": "pmc",
+  "chars": 60014,
+  "usable": true
+ },
+ "38418819": {
+  "source": "pmc",
+  "chars": 60330,
+  "usable": true
+ },
+ "38496213": {
+  "source": "pmc",
+  "chars": 27245,
+  "usable": true
+ },
+ "38533395": {
+  "source": "pmc",
+  "chars": 19967,
+  "usable": true
+ },
+ "38642039": {
+  "source": "author_library_download",
+  "chars": 42840,
+  "usable": true,
+  "pages": 9,
+  "title_match": 1.0
+ },
+ "38678674": {
+  "source": "author_library_download",
+  "chars": 33690,
+  "usable": true,
+  "pages": 6,
+  "title_match": 1.0
+ },
+ "38689150": {
+  "source": "author_library_download",
+  "chars": 9614,
+  "usable": true,
+  "pages": 3,
+  "title_match": 1.0
+ },
+ "38734080": {
+  "source": "author_library_download",
+  "chars": 53694,
+  "usable": true,
+  "pages": 17,
+  "title_match": 1.0
+ },
+ "38765672": {
+  "source": "pmc",
+  "chars": 33016,
+  "usable": true
+ },
+ "38794015": {
+  "source": "pmc",
+  "chars": 28642,
+  "usable": true
+ },
+ "38981475": {
+  "source": "pmc",
+  "chars": 57075,
+  "usable": true
+ },
+ "39009577": {
+  "source": "pmc",
+  "chars": 45417,
+  "usable": true
+ },
+ "39016273": {
+  "source": "pmc",
+  "chars": 32663,
+  "usable": true
+ },
+ "39067154": {
+  "source": "author_library_download",
+  "chars": 40342,
+  "usable": true,
+  "pages": 6,
+  "title_match": 1.0
+ },
+ "39110635": {
+  "source": "pmc",
+  "chars": 74703,
+  "usable": true
+ },
+ "39122953": {
+  "source": "author_library_download",
+  "chars": 64080,
+  "usable": true,
+  "pages": 10,
+  "title_match": 1.0
+ },
+ "39235364": {
+  "source": "pmc",
+  "chars": 36202,
+  "usable": true
+ },
+ "39550475": {
+  "source": "pmc",
+  "chars": 54021,
+  "usable": true
+ },
+ "39679558": {
+  "source": "unpaywall",
+  "chars": 81612,
+  "usable": true
+ },
+ "39728674": {
+  "source": "pmc",
+  "chars": 31005,
+  "usable": true
+ },
+ "39736135": {
+  "source": "pmc",
+  "chars": 44302,
+  "usable": true
+ },
+ "39771935": {
+  "source": "pmc",
+  "chars": 33084,
+  "usable": true
+ },
+ "39818352": {
+  "source": "author_library_download",
+  "chars": 6371,
+  "usable": true,
+  "pages": 2,
+  "title_match": 1.0
+ },
+ "39932966": {
+  "source": "pmc",
+  "chars": 56391,
+  "usable": true
+ },
+ "40002652": {
+  "source": "pmc",
+  "chars": 57590,
+  "usable": true
+ },
+ "40034356": {
+  "source": "pmc",
+  "chars": 48763,
+  "usable": true
+ },
+ "40081375": {
+  "source": "author_library_download",
+  "chars": 63359,
+  "usable": true,
+  "pages": 13,
+  "title_match": 1.0
+ },
+ "40134878": {
+  "source": "pmc",
+  "chars": 64066,
+  "usable": true
+ },
+ "40193128": {
+  "source": "pmc",
+  "chars": 40291,
+  "usable": true
+ },
+ "40199913": {
+  "source": "pmc",
+  "chars": 81406,
+  "usable": true
+ },
+ "40274518": {
+  "source": null,
+  "chars": 0,
+  "usable": false,
+  "reason": "not accessible through the author's library"
+ },
+ "40274870": {
+  "source": "pmc",
+  "chars": 36916,
+  "usable": true
+ },
+ "40331561": {
+  "source": "author_library_download",
+  "chars": 61602,
+  "usable": true,
+  "pages": 17,
+  "title_match": 1.0
+ },
+ "40391181": {
+  "source": "pmc",
+  "chars": 85959,
+  "usable": true
+ },
+ "40394123": {
+  "source": "pmc",
+  "chars": 43606,
+  "usable": true
+ },
+ "40428285": {
+  "source": "pmc",
+  "chars": 21656,
+  "usable": true
+ },
+ "40484951": {
+  "source": "pmc",
+  "chars": 31799,
+  "usable": true
+ },
+ "40497096": {
+  "source": "pmc",
+  "chars": 26340,
+  "usable": true
+ },
+ "40522559": {
+  "source": "crossref_tdm",
+  "chars": 62206,
+  "usable": true
+ },
+ "40589085": {
+  "source": "author_library_download",
+  "chars": 94087,
+  "usable": true,
+  "pages": 20,
+  "title_match": 1.0
+ },
+ "40602315": {
+  "source": "author_library_download",
+  "chars": 83784,
+  "usable": true,
+  "pages": 16,
+  "title_match": 1.0
+ },
+ "40603911": {
+  "source": "pmc",
+  "chars": 58730,
+  "usable": true
+ },
+ "40671834": {
+  "source": "pmc",
+  "chars": 35909,
+  "usable": true
+ },
+ "40817276": {
+  "source": "pmc",
+  "chars": 33195,
+  "usable": true
+ },
+ "40821713": {
+  "source": "pmc",
+  "chars": 75884,
+  "usable": true
+ },
+ "40845608": {
+  "source": "author_library_download",
+  "chars": 52754,
+  "usable": true,
+  "pages": 11,
+  "title_match": 1.0
+ },
+ "40868358": {
+  "source": "pmc",
+  "chars": 46897,
+  "usable": true
+ },
+ "40892131": {
+  "source": "pmc",
+  "chars": 60380,
+  "usable": true
+ },
+ "40897582": {
+  "source": "author_library_download",
+  "chars": 48662,
+  "usable": true,
+  "pages": 9,
+  "title_match": 1.0
+ },
+ "40924538": {
+  "source": "pmc",
+  "chars": 39472,
+  "usable": true
+ },
+ "40952774": {
+  "source": "pmc",
+  "chars": 28902,
+  "usable": true
+ },
+ "41022812": {
+  "source": "pmc",
+  "chars": 41635,
+  "usable": true
+ },
+ "41040554": {
+  "source": "pmc",
+  "chars": 17642,
+  "usable": true
+ },
+ "41060830": {
+  "source": "pmc",
+  "chars": 15363,
+  "usable": true
+ },
+ "41125681": {
+  "source": "pmc",
+  "chars": 40745,
+  "usable": true
+ },
+ "41145474": {
+  "source": "author_library_download",
+  "chars": 6454,
+  "usable": true,
+  "pages": 2,
+  "title_match": 1.0
+ },
+ "41161368": {
+  "source": "author_library_download",
+  "chars": 33726,
+  "usable": true,
+  "pages": 6,
+  "title_match": 1.0
+ },
+ "41168336": {
+  "source": "unpaywall",
+  "chars": 9261,
+  "usable": true
+ },
+ "41174777": {
+  "source": "pmc",
+  "chars": 19700,
+  "usable": true
+ },
+ "41206220": {
+  "source": "pmc",
+  "chars": 37865,
+  "usable": true
+ },
+ "41240288": {
+  "source": "author_library_download",
+  "chars": 5420,
+  "usable": true,
+  "pages": 2,
+  "title_match": 1.0
+ },
+ "41262491": {
+  "source": "pmc",
+  "chars": 19799,
+  "usable": true
+ },
+ "41295290": {
+  "source": "pmc",
+  "chars": 34801,
+  "usable": true
+ },
+ "41370279": {
+  "source": "pmc",
+  "chars": 25255,
+  "usable": true
+ },
+ "41398345": {
+  "source": "pmc",
+  "chars": 76150,
+  "usable": true
+ },
+ "41441047": {
+  "source": "pmc",
+  "chars": 78352,
+  "usable": true
+ },
+ "41459572": {
+  "source": "pmc",
+  "chars": 44398,
+  "usable": true
+ },
+ "41508117": {
+  "source": "pmc",
+  "chars": 46835,
+  "usable": true
+ },
+ "41612899": {
+  "source": "pmc",
+  "chars": 31934,
+  "usable": true
+ },
+ "41624469": {
+  "source": "pmc",
+  "chars": 16331,
+  "usable": true
+ },
+ "41629260": {
+  "source": "pmc",
+  "chars": 29767,
+  "usable": true
+ },
+ "41632159": {
+  "source": "pmc",
+  "chars": 18697,
+  "usable": true
+ },
+ "41688057": {
+  "source": "pmc",
+  "chars": 44536,
+  "usable": true
+ },
+ "41714379": {
+  "source": "pmc",
+  "chars": 56429,
+  "usable": true
+ },
+ "41792206": {
+  "source": "pmc",
+  "chars": 45629,
+  "usable": true
+ },
+ "41828057": {
+  "source": "pmc",
+  "chars": 24896,
+  "usable": true
+ },
+ "41832267": {
+  "source": "pmc",
+  "chars": 29563,
+  "usable": true
+ },
+ "41843889": {
+  "source": "pmc",
+  "chars": 56819,
+  "usable": true
+ },
+ "41854791": {
+  "source": "pmc",
+  "chars": 44772,
+  "usable": true
+ },
+ "41867206": {
+  "source": "pmc",
+  "chars": 21209,
+  "usable": true
+ },
+ "41868752": {
+  "source": "pmc",
+  "chars": 34333,
+  "usable": true
+ },
+ "41921379": {
+  "source": "author_library_download",
+  "chars": 52865,
+  "usable": true,
+  "pages": 12,
+  "title_match": 1.0
+ },
+ "41923229": {
+  "source": "pmc",
+  "chars": 47565,
+  "usable": true
+ },
+ "41959296": {
+  "source": "pmc",
+  "chars": 42751,
+  "usable": true
+ },
+ "41959525": {
+  "source": "pmc",
+  "chars": 38278,
+  "usable": true
+ },
+ "41970388": {
+  "source": "pmc",
+  "chars": 16727,
+  "usable": true
+ },
+ "41991559": {
+  "source": "pmc",
+  "chars": 91822,
+  "usable": true
+ },
+ "41998703": {
+  "source": "pmc",
+  "chars": 39005,
+  "usable": true
+ },
+ "42001770": {
+  "source": "author_library_download",
+  "chars": 38808,
+  "usable": true,
+  "pages": 7,
+  "title_match": 1.0
+ },
+ "42004011": {
+  "source": "pmc",
+  "chars": 30651,
+  "usable": true
+ },
+ "42034776": {
+  "source": "pmc",
+  "chars": 176065,
+  "usable": true
+ },
+ "42045763": {
+  "source": "crossref_tdm",
+  "chars": 54822,
+  "usable": true
+ },
+ "42068429": {
+  "source": "crossref_tdm",
+  "chars": 89543,
+  "usable": true
+ },
+ "42072224": {
+  "source": "pmc",
+  "chars": 52323,
+  "usable": true
+ },
+ "42073174": {
+  "source": "pmc",
+  "chars": 47670,
+  "usable": true
+ },
+ "42084623": {
+  "source": "crossref_tdm",
+  "chars": 118797,
+  "usable": true
+ },
+ "42100562": {
+  "source": "pmc",
+  "chars": 75102,
+  "usable": true
+ },
+ "42106058": {
+  "source": "author_library_download",
+  "chars": 6009,
+  "usable": true,
+  "pages": 2,
+  "title_match": 1.0
+ },
+ "42123173": {
+  "source": "pmc",
+  "chars": 44598,
+  "usable": true
+ },
+ "42149212": {
+  "source": "crossref_tdm",
+  "chars": 59618,
+  "usable": true
+ },
+ "42149898": {
+  "source": "pmc",
+  "chars": 59930,
+  "usable": true
+ },
+ "42174284": {
+  "source": "crossref_tdm",
+  "chars": 80821,
+  "usable": true
+ },
+ "42179107": {
+  "source": "author_library_download",
+  "chars": 48957,
+  "usable": true,
+  "pages": 10,
+  "title_match": 1.0
+ },
+ "42180556": {
+  "source": "pmc",
+  "chars": 80168,
+  "usable": true
+ },
+ "42184237": {
+  "source": "author_library_download",
+  "chars": 63897,
+  "usable": true,
+  "pages": 16,
+  "title_match": 1.0
+ },
+ "42189256": {
+  "source": "crossref_tdm",
+  "chars": 60980,
+  "usable": true
+ },
+ "42197874": {
+  "source": "pmc",
+  "chars": 53668,
+  "usable": true
+ },
+ "42201923": {
+  "source": "pmc",
+  "chars": 51252,
+  "usable": true
+ },
+ "42202491": {
+  "source": "pmc",
+  "chars": 24502,
+  "usable": true
+ },
+ "42203860": {
+  "source": "author_library_download",
+  "chars": 67024,
+  "usable": true,
+  "pages": 11,
+  "title_match": 1.0
+ },
+ "42219487": {
+  "source": "pmc",
+  "chars": 69612,
+  "usable": true
+ },
+ "42234845": {
+  "source": "author_library_download",
+  "chars": 55040,
+  "usable": true,
+  "pages": 13,
+  "title_match": 1.0
+ },
+ "42278280": {
+  "source": "pmc",
+  "chars": 46515,
+  "usable": true
+ },
+ "42280202": {
+  "source": "pmc",
+  "chars": 58035,
+  "usable": true
+ },
+ "42280934": {
+  "source": "pmc",
+  "chars": 96078,
+  "usable": true
+ },
+ "42317952": {
+  "source": "pmc",
+  "chars": 38976,
+  "usable": true
+ },
+ "42324433": {
+  "source": "crossref_tdm",
+  "chars": 92547,
+  "usable": true
+ },
+ "42337295": {
+  "source": "pmc",
+  "chars": 57578,
+  "usable": true
+ },
+ "42342721": {
+  "source": "unpaywall",
+  "chars": 46045,
+  "usable": true
+ },
+ "42346593": {
+  "source": "pmc",
+  "chars": 23982,
+  "usable": true
+ },
+ "42356777": {
+  "source": "pmc",
+  "chars": 47932,
+  "usable": true
+ },
+ "42366214": {
+  "source": "unpaywall",
+  "chars": 60393,
+  "usable": true
+ },
+ "42370153": {
+  "source": "pmc",
+  "chars": 56003,
+  "usable": true
+ },
+ "42376235": {
+  "source": "pmc",
+  "chars": 61375,
+  "usable": true
+ },
+ "42391076": {
+  "source": "author_library_download",
+  "chars": 61672,
+  "usable": true,
+  "pages": 11,
+  "title_match": 1.0
+ },
+ "42392971": {
+  "source": "pmc",
+  "chars": 53936,
+  "usable": true
+ },
+ "42401645": {
+  "source": "pmc",
+  "chars": 47873,
+  "usable": true
+ },
+ "42402960": {
+  "source": "pmc",
+  "chars": 51714,
+  "usable": true
+ },
+ "42427895": {
+  "source": "pmc",
+  "chars": 24786,
+  "usable": true
+ },
+ "42427937": {
+  "source": "pmc",
+  "chars": 143867,
+  "usable": true
+ },
+ "42454314": {
+  "source": "pmc",
+  "chars": 54750,
+  "usable": true
+ },
+ "42457790": {
+  "source": "unpaywall",
+  "chars": 63257,
+  "usable": true
+ },
+ "42463394": {
+  "source": null,
+  "chars": 0,
+  "usable": false,
+  "reason": "not accessible through the author's library"
+ },
+ "42463758": {
+  "source": "pmc",
+  "chars": 83324,
+  "usable": true
+ },
+ "42497882": {
+  "source": "author_library_download",
+  "chars": 79809,
+  "usable": true,
+  "pages": 20,
+  "title_match": 1.0
+ },
+ "42506962": {
+  "source": "pmc",
+  "chars": 37011,
+  "usable": true
+ },
+ "42512660": {
+  "source": "pmc",
+  "chars": 60181,
+  "usable": true
+ },
+ "42513439": {
+  "source": "pmc",
+  "chars": 68996,
+  "usable": true
+ },
+ "42514124": {
+  "source": "pmc",
+  "chars": 46293,
+  "usable": true
+ },
+ "42518934": {
+  "source": "author_library_download",
+  "chars": 5978,
+  "usable": true,
+  "pages": 2,
+  "title_match": 1.0
+ },
+ "42529432": {
+  "source": "pmc",
+  "chars": 43148,
+  "usable": true
+ },
+ "42530595": {
+  "source": "crossref_tdm",
+  "chars": 46904,
+  "usable": true
+ },
+ "42532802": {
+  "source": "author_library_download",
+  "chars": 55102,
+  "usable": true,
+  "pages": 14,
+  "title_match": 1.0
+ },
+ "42537392": {
+  "source": "author_library_download",
+  "chars": 83706,
+  "usable": true,
+  "pages": 16,
+  "title_match": 1.0
+ },
+ "42557237": {
+  "source": "author_library_download",
+  "chars": 54166,
+  "usable": true,
+  "pages": 11,
+  "title_match": 1.0
+ },
+ "42570963": {
+  "source": "pmc",
+  "chars": 47437,
+  "usable": true
+ },
+ "42575158": {
+  "source": "author_library_download",
+  "chars": 74362,
+  "usable": true,
+  "pages": 21,
+  "title_match": 1.0
+ },
+ "42602010": {
+  "source": "pmc",
+  "chars": 59288,
+  "usable": true
+ },
+ "42612264": {
+  "source": "author_library_download",
+  "chars": 50394,
+  "usable": true,
+  "pages": 10,
+  "title_match": 1.0
+ },
+ "42620114": {
+  "source": "pmc",
+  "chars": 15190,
+  "usable": true
+ },
+ "42622946": {
+  "source": "crossref_tdm",
+  "chars": 68007,
+  "usable": true
+ },
+ "42623034": {
+  "source": "pmc",
+  "chars": 60775,
+  "usable": true
+ },
+ "42626529": {
+  "source": "pmc",
+  "chars": 41904,
+  "usable": true
+ },
+ "42630411": {
+  "source": "pmc",
+  "chars": 99623,
+  "usable": true
+ },
+ "42632582": {
+  "source": "author_library_download",
+  "chars": 52359,
+  "usable": true,
+  "pages": 23,
+  "title_match": 1.0
+ },
+ "42643244": {
+  "source": "pmc",
+  "chars": 37654,
+  "usable": true
+ },
+ "42644107": {
+  "source": "pmc",
+  "chars": 35772,
+  "usable": true
+ },
+ "42649840": {
+  "source": "pmc",
+  "chars": 53544,
+  "usable": true
+ },
+ "42649909": {
+  "source": "pmc",
+  "chars": 42678,
+  "usable": true
+ },
+ "42650492": {
+  "source": "pmc",
+  "chars": 48823,
+  "usable": true
+ },
+ "42651181": {
+  "source": "pmc",
+  "chars": 37596,
+  "usable": true
+ },
+ "42659949": {
+  "source": "author_library_download",
+  "chars": 71742,
+  "usable": true,
+  "pages": 14,
+  "title_match": 1.0
+ },
+ "42683100": {
+  "source": "pmc",
+  "chars": 40440,
+  "usable": true
+ },
+ "42684502": {
+  "source": "unpaywall",
+  "chars": 62118,
+  "usable": true
+ },
+ "42687984": {
+  "source": "pmc",
+  "chars": 30526,
+  "usable": true
+ },
+ "42691621": {
+  "source": "author_library_download",
+  "chars": 96119,
+  "usable": true,
+  "pages": 14,
+  "title_match": 1.0
+ },
+ "42699352": {
+  "source": "pmc",
+  "chars": 20916,
+  "usable": true
+ },
+ "42716108": {
+  "source": "unpaywall",
+  "chars": 60883,
+  "usable": true
+ },
+ "42738163": {
+  "source": "pmc",
+  "chars": 45076,
+  "usable": true
+ },
+ "42738835": {
+  "source": "pmc",
+  "chars": 143941,
+  "usable": true
+ },
+ "42739233": {
+  "source": "pmc",
+  "chars": 55046,
+  "usable": true
+ },
+ "42742790": {
+  "source": "crossref_tdm",
+  "chars": 70255,
+  "usable": true
+ },
+ "42745115": {
+  "source": "crossref_tdm",
+  "chars": 82246,
+  "usable": true
+ },
+ "42753519": {
+  "source": "author_library_download",
+  "chars": 43530,
+  "usable": true,
+  "pages": 8,
+  "title_match": 1.0
+ },
+ "42756207": {
+  "source": "pmc",
+  "chars": 65899,
+  "usable": true
+ },
+ "42768276": {
+  "source": "crossref_tdm",
+  "chars": 70037,
+  "usable": true
+ },
+ "42768333": {
+  "source": "pmc",
+  "chars": 37476,
+  "usable": true
+ },
+ "42777146": {
+  "source": "pmc",
+  "chars": 55160,
+  "usable": true
+ },
+ "42779736": {
+  "source": "author_library_download",
+  "usable": false,
+  "reason": "uploaded PDF is a different article (title mismatch)"
+ },
+ "42782336": {
+  "source": "crossref_tdm",
+  "chars": 103150,
+  "usable": true
+ },
+ "9224618": {
+  "source": "unpaywall",
+  "chars": 26694,
+  "usable": true
+ }
+}

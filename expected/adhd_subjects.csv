@@ -1,0 +1,931 @@
+id,site,dx,age,sex,T,zero_var_rois,included,exclusion,adhd,site_name
+10003,5,0,9.29,0.0,171,0,True,,0,NYU
+10004,5,0,13.75,0.0,171,0,True,,0,NYU
+10006,5,0,11.18,0.0,171,0,True,,0,NYU
+10008,5,0,14.48,0.0,171,0,True,,0,NYU
+10009,5,0,12.1,1.0,171,0,True,,0,NYU
+10010,5,0,11.32,1.0,171,0,True,,0,NYU
+10014,5,0,7.55,0.0,171,0,True,,0,NYU
+10021,5,0,12.54,0.0,171,0,True,,0,NYU
+10023,5,0,13.42,1.0,171,0,True,,0,NYU
+10024,5,0,8.26,1.0,171,0,True,,0,NYU
+10031,5,0,11.87,0.0,171,0,True,,0,NYU
+10034,5,0,10.86,0.0,171,0,True,,0,NYU
+10036,5,0,9.45,0.0,171,0,True,,0,NYU
+10038,5,0,12.79,0.0,171,0,True,,0,NYU
+10039,5,0,13.28,1.0,171,0,True,,0,NYU
+10043,5,0,8.16,1.0,171,0,True,,0,NYU
+10045,5,0,12.49,1.0,171,0,True,,0,NYU
+10046,5,0,9.75,1.0,171,0,True,,0,NYU
+10052,5,0,16.31,1.0,171,0,True,,0,NYU
+10053,5,0,15.28,0.0,171,0,True,,0,NYU
+10054,5,0,17.83,1.0,171,0,True,,0,NYU
+10057,5,0,17.7,1.0,171,0,True,,0,NYU
+10058,5,0,14.2,1.0,171,0,True,,0,NYU
+10059,5,0,17.89,0.0,171,0,True,,0,NYU
+10063,5,0,15.91,0.0,171,0,True,,0,NYU
+10065,5,0,14.19,0.0,171,0,True,,0,NYU
+10066,5,0,13.9,0.0,171,0,True,,0,NYU
+10068,5,0,13.3,1.0,171,0,True,,0,NYU
+10069,5,0,16.93,1.0,171,0,True,,0,NYU
+10070,5,0,10.52,1.0,171,0,True,,0,NYU
+10076,5,0,15.95,0.0,171,0,True,,0,NYU
+10077,5,0,8.03,0.0,171,0,True,,0,NYU
+10079,5,0,15.27,1.0,171,0,True,,0,NYU
+10080,5,0,17.86,0.0,171,0,True,,0,NYU
+10082,5,0,11.4,1.0,171,0,True,,0,NYU
+10083,5,0,14.42,0.0,171,0,True,,0,NYU
+10084,5,0,17.96,0.0,171,0,True,,0,NYU
+10088,5,0,14.66,1.0,171,0,True,,0,NYU
+10089,5,0,14.87,0.0,171,0,True,,0,NYU
+10092,5,0,17.3,1.0,171,0,True,,0,NYU
+10093,5,0,15.21,0.0,171,0,True,,0,NYU
+10094,5,0,15.21,0.0,171,0,True,,0,NYU
+10097,5,0,14.38,0.0,171,0,True,,0,NYU
+10099,5,0,9.96,0.0,171,0,True,,0,NYU
+10100,5,0,16.88,1.0,171,0,True,,0,NYU
+10102,5,0,16.55,1.0,171,0,True,,0,NYU
+10110,5,0,16.08,0.0,171,0,True,,0,NYU
+10111,5,0,7.74,1.0,171,0,True,,0,NYU
+10112,5,0,14.79,1.0,171,0,True,,0,NYU
+10113,5,0,14.91,0.0,171,0,True,,0,NYU
+10114,5,0,16.73,1.0,171,0,True,,0,NYU
+10117,5,0,9.35,1.0,171,0,True,,0,NYU
+10120,5,0,17.09,0.0,171,0,True,,0,NYU
+10121,5,0,14.18,0.0,171,0,True,,0,NYU
+10122,5,0,16.28,1.0,171,0,True,,0,NYU
+10123,5,0,16.13,1.0,171,0,True,,0,NYU
+10124,5,0,14.06,0.0,171,0,True,,0,NYU
+10125,5,0,7.19,1.0,171,0,True,,0,NYU
+10128,5,0,9.53,1.0,171,0,True,,0,NYU
+15002,8,0,7.17,0.0,71,0,False,site without ADHD participants (WashU),0,WashU
+15003,8,0,9.18,1.0,71,0,False,site without ADHD participants (WashU),0,WashU
+15005,8,0,21.13,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15006,8,0,21.81,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15007,8,0,21.22,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15008,8,0,8.64,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15010,8,0,7.63,0.0,128,7,False,site without ADHD participants (WashU),0,WashU
+15012,8,0,8.96,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15013,8,0,7.67,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15014,8,0,7.09,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15015,8,0,8.1,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15017,8,0,8.02,1.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15019,8,0,8.28,1.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15020,8,0,8.41,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15021,8,0,7.52,0.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15022,8,0,9.17,1.0,128,0,False,site without ADHD participants (WashU),0,WashU
+15023,8,0,7.77,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15024,8,0,7.25,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15025,8,0,7.75,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15028,8,0,9.23,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15029,8,0,11.24,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15030,8,0,14.45,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15031,8,0,12.35,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15033,8,0,11.96,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15034,8,0,10.28,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15035,8,0,11.17,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15037,8,0,14.43,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15038,8,0,12.38,1.0,127,1,False,site without ADHD participants (WashU),0,WashU
+15039,8,0,14.25,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15040,8,0,15.0,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15041,8,0,14.73,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15042,8,0,13.66,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15043,8,0,14.56,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15044,8,0,10.35,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15045,8,0,13.18,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15046,8,0,9.63,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15047,8,0,13.07,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15048,8,0,11.62,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15049,8,0,9.98,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15050,8,0,11.43,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15051,8,0,8.16,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15053,8,0,15.29,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15054,8,0,13.47,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15055,8,0,9.2,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15056,8,0,10.97,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15058,8,0,14.08,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15059,8,0,9.05,0.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15060,8,0,9.76,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15061,8,0,12.04,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+15062,8,0,12.88,1.0,127,0,False,site without ADHD participants (WashU),0,WashU
+16001,7,0,10.11,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16002,7,0,10.16,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16003,7,0,10.46,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16004,7,0,10.49,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16005,7,0,10.57,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16006,7,0,10.76,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16007,7,0,10.93,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16008,7,0,11.03,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16009,7,0,11.12,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16010,7,0,11.24,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16011,7,0,11.28,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16012,7,0,11.41,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16013,7,0,11.53,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16014,7,0,11.69,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16015,7,0,11.7,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16016,7,0,11.71,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16017,7,0,11.75,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16018,7,0,12.12,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16019,7,0,12.23,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16020,7,0,12.35,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16021,7,0,12.41,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16022,7,0,12.47,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16023,7,0,12.51,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16024,7,0,12.65,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16025,7,0,12.71,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16026,7,0,12.88,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16027,7,0,12.91,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16028,7,0,13.03,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16029,7,0,13.11,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16030,7,0,13.44,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16031,7,0,13.53,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16032,7,0,13.65,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16033,7,0,13.68,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16034,7,0,13.87,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16035,7,0,13.94,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16036,7,0,13.97,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16037,7,0,14.15,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16038,7,0,14.24,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16039,7,0,14.57,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16040,7,0,14.63,0.0,191,2,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16041,7,0,14.82,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16042,7,0,14.84,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16043,7,0,14.85,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16044,7,0,14.85,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16045,7,0,14.89,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16046,7,0,14.99,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16047,7,0,15.15,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16048,7,0,15.56,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16049,7,0,15.69,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16050,7,0,15.78,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16051,7,0,15.88,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16052,7,0,15.91,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16053,7,0,15.92,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16054,7,0,16.05,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16055,7,0,16.16,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16056,7,0,16.28,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16057,7,0,16.74,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16058,7,0,17.01,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16059,7,0,17.13,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16060,7,0,17.16,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16061,7,0,17.23,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16062,7,0,17.44,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16063,7,0,17.46,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16064,7,0,17.49,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16065,7,0,17.84,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16066,7,0,17.86,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16067,7,0,17.91,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16068,7,0,17.96,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16069,7,0,18.14,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16070,7,0,18.31,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16071,7,0,18.33,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16072,7,0,18.43,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16073,7,0,18.48,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16074,7,0,18.49,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16075,7,0,18.52,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16076,7,0,18.6,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16077,7,0,18.72,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16078,7,0,18.72,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16079,7,0,18.74,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16080,7,0,18.8,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16081,7,0,18.81,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16082,7,0,18.85,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16083,7,0,18.86,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16084,7,0,18.9,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16085,7,0,18.9,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16086,7,0,18.93,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16087,7,0,18.96,1.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16088,7,0,19.66,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+16089,7,0,20.45,0.0,191,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+20001,3,0,10.09,1.0,118,0,True,,0,KKI
+20002,3,0,10.97,0.0,118,0,True,,0,KKI
+20003,3,0,9.47,1.0,118,0,True,,0,KKI
+20014,3,0,10.63,1.0,146,0,True,,0,KKI
+20015,3,0,8.39,1.0,146,0,True,,0,KKI
+20016,3,0,11.32,1.0,146,0,True,,0,KKI
+20021,3,0,11.82,1.0,146,0,True,,0,KKI
+20022,3,0,11.77,1.0,152,0,True,,0,KKI
+21005,5,0,11.03,1.0,170,0,True,,0,NYU
+21007,5,0,10.52,1.0,170,0,True,,0,NYU
+21016,5,0,16.55,1.0,170,0,True,,0,NYU
+21018,5,0,11.73,1.0,170,0,True,,0,NYU
+21019,5,0,15.53,1.0,170,0,True,,0,NYU
+21020,5,0,15.42,0.0,170,0,True,,0,NYU
+21024,5,0,8.5,0.0,170,0,True,,0,NYU
+21028,5,0,8.52,0.0,170,0,True,,0,NYU
+21029,5,0,10.73,1.0,170,0,True,,0,NYU
+21034,5,0,13.18,1.0,170,0,True,,0,NYU
+21038,5,0,7.26,1.0,170,0,True,,0,NYU
+21041,5,0,12.1,0.0,170,0,True,,0,NYU
+23001,6,0,9.33,1.0,72,0,True,,0,OHSU
+23005,6,0,11.75,1.0,72,0,True,,0,OHSU
+23006,6,0,9.25,0.0,72,0,True,,0,OHSU
+23008,6,0,9.17,1.0,72,0,True,,0,OHSU
+23010,6,0,7.67,0.0,72,0,True,,0,OHSU
+23011,6,0,8.92,1.0,72,0,True,,0,OHSU
+23013,6,0,10.58,1.0,72,0,True,,0,OHSU
+23016,6,0,10.25,0.0,72,0,True,,0,OHSU
+23017,6,0,12.5,0.0,72,0,True,,0,OHSU
+23018,6,0,9.5,0.0,72,0,True,,0,OHSU
+23019,6,0,8.08,0.0,72,0,True,,0,OHSU
+23020,6,0,11.0,1.0,72,0,True,,0,OHSU
+23024,6,0,9.58,0.0,72,0,True,,0,OHSU
+23025,6,0,8.33,0.0,72,0,True,,0,OHSU
+23026,6,0,8.33,0.0,72,0,True,,0,OHSU
+23027,6,0,11.58,1.0,72,0,True,,0,OHSU
+23028,6,0,9.92,0.0,72,0,True,,0,OHSU
+23030,6,0,8.5,1.0,72,0,True,,0,OHSU
+23031,6,0,11.92,1.0,72,0,True,,0,OHSU
+23033,6,0,8.5,0.0,72,0,True,,0,OHSU
+23035,6,0,9.75,1.0,72,0,True,,0,OHSU
+23036,6,0,9.75,0.0,72,0,True,,0,OHSU
+23037,6,0,9.42,1.0,72,0,True,,0,OHSU
+23038,6,0,9.33,1.0,72,0,True,,0,OHSU
+23039,6,0,11.17,1.0,72,0,True,,0,OHSU
+23040,6,0,7.5,0.0,72,0,True,,0,OHSU
+23041,6,0,9.92,0.0,72,0,True,,0,OHSU
+23042,6,0,8.08,0.0,72,0,True,,0,OHSU
+25000,7,0,15.29,1.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+25001,7,0,14.53,0.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+25003,7,0,14.4,1.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+25009,7,0,13.87,1.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+25013,7,0,13.64,1.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",0,Pittsburgh
+27000,4,0,20.9,0.0,256,0,True,,0,NeuroIMAGE
+27005,4,0,18.65,0.0,256,0,True,,0,NeuroIMAGE
+27008,4,0,25.04,1.0,256,0,True,,0,NeuroIMAGE
+27010,4,0,16.45,0.0,256,0,True,,0,NeuroIMAGE
+27012,4,0,14.05,0.0,256,0,True,,0,NeuroIMAGE
+27015,4,0,20.34,0.0,256,0,True,,0,NeuroIMAGE
+27016,4,0,20.31,0.0,256,0,True,,0,NeuroIMAGE
+27017,4,0,26.31,0.0,256,0,True,,0,NeuroIMAGE
+27020,4,0,23.59,0.0,256,0,True,,0,NeuroIMAGE
+27021,4,0,20.02,0.0,256,0,True,,0,NeuroIMAGE
+27022,4,0,16.65,0.0,256,0,True,,0,NeuroIMAGE
+27024,4,0,20.67,0.0,256,0,True,,0,NeuroIMAGE
+27025,4,0,21.53,0.0,256,0,True,,0,NeuroIMAGE
+27026,4,0,20.55,0.0,256,0,True,,0,NeuroIMAGE
+1000804,5,0,7.29,1.0,171,0,True,,0,NYU
+1017176,4,0,11.66,0.0,256,0,True,,0,NeuroIMAGE
+1018959,3,0,12.36,0.0,147,0,True,,0,KKI
+1043241,3,0,9.12,1.0,147,0,True,,0,KKI
+1050345,1,0,12.67,1.0,231,0,True,,0,Peking
+1050975,1,0,13.58,1.0,231,0,True,,0,Peking
+1056121,1,0,13.92,1.0,231,0,True,,0,Peking
+1068505,1,0,10.25,1.0,231,0,True,,0,Peking
+1084884,6,0,9.416666667,0.0,73,0,True,,0,OHSU
+1093743,1,0,11.92,1.0,231,0,True,,0,Peking
+1113498,1,0,14.83,0.0,231,0,True,,0,Peking
+1117299,1,0,13.5,1.0,231,0,True,,0,Peking
+1125505,4,0,19.3,1.0,256,0,True,,0,NeuroIMAGE
+1127915,5,0,12.44,0.0,171,0,True,,0,NYU
+1132854,1,0,13.92,1.0,231,0,True,,0,Peking
+1139030,1,0,11.33,0.0,231,0,True,,0,Peking
+1177160,1,0,10.5,0.0,231,0,True,,0,Peking
+1245758,1,0,8.58,0.0,230,0,True,,0,Peking
+1253411,1,0,8.08,1.0,230,0,True,,0,Peking
+1258069,1,0,9.92,0.0,231,0,True,,0,Peking
+1266183,3,0,9.67,0.0,119,0,True,,0,KKI
+1302449,1,0,8.58,0.0,231,0,True,,0,Peking
+1312097,4,0,15.41,1.0,256,0,True,,0,NeuroIMAGE
+1320247,5,0,8.59,1.0,171,0,True,,0,NYU
+1359325,5,0,10.76,1.0,171,0,True,,0,NYU
+1386056,6,0,8.0,1.0,73,0,True,,0,OHSU
+1391181,1,0,9.83,0.0,231,0,True,,0,Peking
+1404738,1,0,12.58,1.0,231,0,True,,0,Peking
+1408093,1,0,11.92,1.0,231,0,True,,0,Peking
+1411495,4,0,15.21,0.0,256,0,True,,0,NeuroIMAGE
+1411536,1,0,13.17,1.0,231,0,True,,0,Peking
+1418396,6,0,8.666666667,1.0,73,0,True,,0,OHSU
+1419103,1,0,9.92,0.0,230,0,True,,0,Peking
+1421489,6,0,8.75,1.0,73,0,True,,0,OHSU
+1435954,5,0,11.92,1.0,171,0,True,,0,NYU
+1469171,1,0,11.58,0.0,231,0,True,,0,Peking
+1481430,6,0,11.91666667,1.0,73,0,True,,0,OHSU
+1494102,1,0,10.33,1.0,231,0,True,,0,Peking
+1502229,6,0,8.583333333,0.0,73,0,True,,0,OHSU
+1517058,1,0,9.75,1.0,230,0,True,,0,Peking
+1535233,3,0,9.64,1.0,147,0,True,,0,KKI
+1538046,4,0,14.59,0.0,256,0,True,,0,NeuroIMAGE
+1548937,6,0,11.16666667,1.0,73,0,True,,0,OHSU
+1562298,1,0,9.58,1.0,231,0,True,,0,Peking
+1567356,5,0,8.91,0.0,171,0,True,,0,NYU
+1581470,1,0,8.83,1.0,230,0,True,,0,Peking
+1588809,4,0,20.08,0.0,256,0,True,,0,NeuroIMAGE
+1594156,3,0,12.87,1.0,119,0,True,,0,KKI
+1638334,3,0,10.44,0.0,119,0,True,,0,KKI
+1647968,6,0,11.0,0.0,73,0,True,,0,OHSU
+1652369,3,0,10.6,0.0,119,0,True,,0,KKI
+1662160,1,0,12.58,1.0,231,0,True,,0,Peking
+1664335,6,0,9.0,0.0,73,0,True,,0,OHSU
+1679142,6,0,10.33333333,1.0,73,0,True,,0,OHSU
+1686092,1,0,9.67,0.0,231,0,True,,0,Peking
+1686265,3,0,8.02,1.0,119,0,True,,0,KKI
+1689948,1,0,11.75,0.0,231,0,True,,0,Peking
+1692275,3,0,10.78,0.0,119,0,True,,0,KKI
+1696588,6,0,8.75,0.0,73,0,True,,0,OHSU
+1700637,5,0,7.68,0.0,171,0,True,,0,NYU
+1735881,3,0,9.39,0.0,119,0,True,,0,KKI
+1737393,5,0,11.24,1.0,171,0,True,,0,NYU
+1779922,3,0,10.84,1.0,147,0,True,,0,KKI
+1794770,1,0,11.75,1.0,231,0,True,,0,Peking
+1805037,1,0,10.08,0.0,231,0,True,,0,Peking
+1842819,3,0,10.09,1.0,119,0,True,,0,KKI
+1846346,3,0,8.91,0.0,147,0,True,,0,KKI
+1849382,1,0,11.67,1.0,230,0,True,,0,Peking
+1854691,1,0,8.83,0.0,230,0,True,,0,Peking
+1854959,5,0,12.99,0.0,171,0,True,,0,NYU
+1860323,1,0,8.75,1.0,231,0,True,,0,Peking
+1875013,1,0,9.83,1.0,231,0,True,,0,Peking
+1875084,5,0,7.17,0.0,171,0,True,,0,NYU
+1875711,1,0,9.75,0.0,231,0,True,,0,Peking
+1879542,1,0,13.58,1.0,231,0,True,,0,Peking
+1884448,5,0,8.91,1.0,171,0,True,,0,NYU
+1912810,1,0,10.33,0.0,231,0,True,,0,Peking
+1916266,1,0,13.17,1.0,231,0,True,,0,Peking
+1934623,5,0,8.45,0.0,171,0,True,,0,NYU
+1951511,1,0,11.92,0.0,230,0,True,,0,Peking
+1962503,3,0,8.67,0.0,119,0,True,,0,KKI
+1985430,1,0,11.92,0.0,230,0,True,,0,Peking
+1988015,3,0,11.17,1.0,147,0,True,,0,KKI
+1995121,5,0,11.43,1.0,171,0,True,,0,NYU
+2018106,3,0,11.66,1.0,147,0,True,,0,KKI
+2033178,1,0,11.33,1.0,231,0,True,,0,Peking
+2051479,1,0,13.75,0.0,230,0,True,,0,Peking
+2054998,6,0,7.333333333,0.0,73,0,True,,0,OHSU
+2081754,1,0,12.17,0.0,231,0,True,,0,Peking
+2101067,1,0,15.17,0.0,230,0,True,,0,Peking
+2104012,3,0,9.62,1.0,119,0,True,,0,KKI
+2106109,1,0,9.92,0.0,231,0,True,,0,Peking
+2107404,1,0,13.08,1.0,231,0,True,,0,Peking
+2123983,1,0,11.67,0.0,231,0,True,,0,Peking
+2124248,6,0,9.333333333,0.0,73,0,True,,0,OHSU
+2136051,5,0,9.23,1.0,171,0,True,,0,NYU
+2138826,3,0,8.46,0.0,119,0,True,,0,KKI
+2140063,1,0,9.42,1.0,231,0,True,,0,Peking
+2155356,6,0,9.333333333,0.0,73,0,True,,0,OHSU
+2208591,1,0,12.5,1.0,231,0,True,,0,Peking
+2232376,6,0,10.33333333,0.0,73,0,True,,0,OHSU
+2232413,6,0,9.166666667,1.0,73,0,True,,0,OHSU
+2240562,1,0,11.83,0.0,231,0,True,,0,Peking
+2249443,1,0,12.0,0.0,231,0,True,,0,Peking
+2266806,1,0,11.25,1.0,231,0,True,,0,Peking
+2268253,1,0,14.83,1.0,231,0,True,,0,Peking
+2275786,1,0,9.5,1.0,230,0,True,,0,Peking
+2296326,1,0,12.17,1.0,231,0,True,,0,Peking
+2310449,1,0,10.33,1.0,231,0,True,,0,Peking
+2342030,1,0,10.17,0.0,230,0,True,,0,Peking
+2344857,3,0,8.92,0.0,147,0,True,,0,KKI
+2352986,4,0,20.47,1.0,256,0,True,,0,NeuroIMAGE
+2360428,3,0,8.56,1.0,119,0,True,,0,KKI
+2371032,3,0,10.73,0.0,147,0,True,,0,KKI
+2377207,1,0,13.83,1.0,231,0,True,,0,Peking
+2408774,1,0,13.08,0.0,231,0,True,,0,Peking
+2409220,6,0,7.666666667,1.0,73,0,True,,0,OHSU
+2411995,1,0,9.75,1.0,230,0,True,,0,Peking
+2419464,4,0,20.04,0.0,256,0,True,,0,NeuroIMAGE
+2426523,6,0,7.916666667,0.0,73,0,True,,0,OHSU
+2427408,1,0,14.08,0.0,231,0,True,,0,Peking
+2427434,6,0,8.083333333,0.0,73,0,True,,0,OHSU
+2443191,1,0,8.92,1.0,230,0,True,,0,Peking
+2488729,1,0,13.75,0.0,230,0,True,,0,Peking
+2493190,1,0,13.33,1.0,231,0,True,,0,Peking
+2498847,1,0,9.75,1.0,231,0,True,,0,Peking
+2511886,1,0,8.33,1.0,230,0,True,,0,Peking
+2528407,1,0,8.92,1.0,230,0,True,,0,Peking
+2535087,1,0,13.33,1.0,231,0,True,,0,Peking
+2538839,1,0,8.92,0.0,231,0,True,,0,Peking
+2554127,3,0,9.02,1.0,119,0,True,,0,KKI
+2558999,3,0,8.87,1.0,147,0,True,,0,KKI
+2559537,1,0,11.17,1.0,231,0,True,,0,Peking
+2572285,3,0,8.33,1.0,147,0,True,,0,KKI
+2574674,4,0,14.05,0.0,256,0,True,,0,NeuroIMAGE
+2578455,6,0,9.5,0.0,73,0,True,,0,OHSU
+2591713,1,0,10.0,1.0,230,0,True,,0,Peking
+2601925,3,0,9.58,1.0,119,0,True,,0,KKI
+2618929,3,0,10.09,1.0,119,0,True,,0,KKI
+2621228,3,0,8.98,0.0,119,0,True,,0,KKI
+2640795,3,0,12.47,1.0,119,0,True,,0,KKI
+2641332,3,0,10.38,0.0,147,0,True,,0,KKI
+2659769,1,0,14.25,1.0,231,0,True,,0,Peking
+2671604,4,0,17.46,1.0,256,0,True,,0,NeuroIMAGE
+2703289,3,0,11.1,1.0,119,0,True,,0,KKI
+2703336,1,0,11.5,0.0,231,0,True,,0,Peking
+2714224,1,0,10.0,0.0,231,0,True,,0,Peking
+2730704,5,0,10.21,0.0,171,0,True,,0,NYU
+2735617,5,0,11.42,1.0,171,0,True,,0,NYU
+2740232,3,0,11.09,1.0,119,0,True,,0,KKI
+2756846,4,0,19.27,0.0,256,0,True,,0,NeuroIMAGE
+2768273,3,0,9.24,0.0,119,0,True,,0,KKI
+2822304,3,0,9.62,0.0,119,0,True,,0,KKI
+2833684,1,0,10.42,1.0,231,0,True,,0,Peking
+2872641,1,0,8.5,0.0,230,0,True,,0,Peking
+2903997,3,0,11.91,0.0,147,0,True,,0,KKI
+2907383,5,0,12.24,0.0,171,0,True,,0,NYU
+2917777,3,0,12.66,1.0,147,0,True,,0,KKI
+2920716,6,0,7.5,1.0,73,0,True,,0,OHSU
+2930625,3,0,9.97,1.0,119,0,True,,0,KKI
+2947936,6,0,8.5,1.0,73,0,True,,0,OHSU
+2959809,6,0,9.083333333,0.0,73,0,True,,0,OHSU
+2991307,5,0,8.3,1.0,171,0,True,,0,NYU
+3004580,1,0,14.0,1.0,231,0,True,,0,Peking
+3007585,4,0,19.05,1.0,256,0,True,,0,NeuroIMAGE
+3011311,5,0,11.56,0.0,171,0,True,,0,NYU
+3048401,6,0,11.58333333,0.0,73,0,True,,0,OHSU
+3051944,6,0,11.75,1.0,73,0,True,,0,OHSU
+3086074,1,0,11.5,1.0,231,0,True,,0,Peking
+3103809,3,0,9.3,1.0,147,0,True,,0,KKI
+3107623,1,0,11.92,0.0,230,0,True,,0,Peking
+3157406,1,0,14.0,1.0,231,0,True,,0,Peking
+3162671,6,0,8.5,1.0,73,0,True,,0,OHSU
+3163200,5,0,11.91,1.0,171,0,True,,0,NYU
+3206978,6,0,8.25,0.0,73,0,True,,0,OHSU
+3212536,1,0,12.17,1.0,231,0,True,,0,Peking
+3212875,6,0,8.666666667,0.0,73,0,True,,0,OHSU
+3224401,1,0,12.92,1.0,231,0,True,,0,Peking
+3233028,1,0,10.42,0.0,231,0,True,,0,Peking
+3239413,1,0,9.25,0.0,231,0,True,,0,Peking
+3243657,5,0,8.56,1.0,171,0,True,,0,NYU
+3244985,6,0,7.166666667,1.0,73,0,True,,0,OHSU
+3248920,1,0,12.17,1.0,231,0,True,,0,Peking
+3262042,1,0,9.75,0.0,231,0,True,,0,Peking
+3269608,1,0,12.08,1.0,231,0,True,,0,Peking
+3277313,1,0,12.33,1.0,231,0,True,,0,Peking
+3302025,6,0,9.0,0.0,73,0,True,,0,OHSU
+3304956,4,0,15.78,1.0,256,0,True,,0,NeuroIMAGE
+3306863,1,0,8.58,0.0,231,0,True,,0,Peking
+3308331,1,0,9.08,1.0,231,0,True,,0,Peking
+3320367,1,0,10.67,1.0,230,0,True,,0,Peking
+3348989,1,0,8.33,0.0,230,0,True,,0,Peking
+3349423,5,0,12.59,0.0,171,0,True,,0,NYU
+3385520,1,0,13.5,1.0,231,0,True,,0,Peking
+3434578,3,0,8.12,0.0,147,0,True,,0,KKI
+3473830,1,0,12.67,1.0,231,0,True,,0,Peking
+3486975,3,0,11.73,0.0,119,0,True,,0,KKI
+3494778,1,0,9.17,1.0,231,0,True,,0,Peking
+3518345,5,0,7.67,0.0,171,0,True,,0,NYU
+3554582,1,0,10.75,0.0,231,0,True,,0,Peking
+3562883,1,0,11.25,1.0,231,0,True,,0,Peking
+3587000,1,0,9.92,0.0,231,0,True,,0,Peking
+3593327,1,0,10.0,1.0,231,0,True,,0,Peking
+3605062,1,0,8.58,0.0,230,0,True,,0,Peking
+3610134,1,0,10.83,1.0,231,0,True,,0,Peking
+3624598,1,0,14.58,1.0,231,0,True,,0,Peking
+3650634,5,0,13.25,0.0,171,0,True,,0,NYU
+3655623,1,0,13.83,1.0,231,0,True,,0,Peking
+3662296,5,0,12.45,0.0,171,0,True,,0,NYU
+3672854,1,0,8.42,0.0,231,0,True,,0,Peking
+3699991,3,0,12.77,1.0,147,0,True,,0,KKI
+3707771,1,0,10.42,1.0,231,0,True,,0,Peking
+3713230,3,0,11.67,0.0,119,0,True,,0,KKI
+3732101,1,0,10.42,0.0,231,0,True,,0,Peking
+3739175,1,0,10.83,0.0,231,0,True,,0,Peking
+3809753,1,0,9.08,0.0,231,0,True,,0,Peking
+3812101,6,0,8.833333333,0.0,73,0,True,,0,OHSU
+3813783,3,0,10.55,0.0,119,0,True,,0,KKI
+3845761,5,0,8.19,1.0,171,0,True,,0,NYU
+3848511,6,0,8.083333333,0.0,73,0,True,,0,OHSU
+3858891,4,0,18.32,1.0,256,0,True,,0,NeuroIMAGE
+3869075,6,0,8.666666667,1.0,73,0,True,,0,OHSU
+3884955,3,0,11.84,1.0,119,0,True,,0,KKI
+3889095,1,0,11.92,1.0,231,0,True,,0,Peking
+3899622,6,0,8.25,0.0,73,0,True,,0,OHSU
+3902469,3,0,10.64,1.0,147,0,True,,0,KKI
+3912996,3,0,9.79,0.0,119,0,True,,0,KKI
+3930512,1,0,12.58,1.0,231,0,True,,0,Peking
+3959823,4,0,17.5,0.0,256,0,True,,0,NeuroIMAGE
+3967265,1,0,13.42,0.0,231,0,True,,0,Peking
+3972472,3,0,9.12,0.0,119,0,True,,0,KKI
+3972956,3,0,10.12,1.0,119,0,True,,0,KKI
+3993793,1,0,10.33,1.0,231,0,True,,0,Peking
+3994098,1,0,12.75,1.0,231,0,True,,0,Peking
+3999344,5,0,9.27,0.0,171,0,True,,0,NYU
+4020830,4,0,18.19,0.0,256,0,True,,0,NeuroIMAGE
+4046678,6,0,8.583333333,0.0,73,0,True,,0,OHSU
+4048810,1,0,14.67,1.0,231,0,True,,0,Peking
+4053836,1,0,9.92,0.0,231,0,True,,0,Peking
+4079254,5,0,10.19,1.0,171,0,True,,0,NYU
+4084645,5,0,7.63,0.0,171,0,True,,0,NYU
+4103874,6,0,7.333333333,0.0,73,0,True,,0,OHSU
+4104523,3,0,12.43,1.0,147,0,True,,0,KKI
+4125514,1,0,9.17,1.0,230,0,True,,0,Peking
+4134561,4,0,15.55,1.0,256,0,True,,0,NeuroIMAGE
+4136226,1,0,11.25,1.0,231,0,True,,0,Peking
+4154182,3,0,9.75,0.0,147,0,True,,0,KKI
+4164316,5,0,10.69,1.0,171,0,True,,0,NYU
+4219416,6,0,8.25,0.0,73,0,True,,0,OHSU
+4256491,1,0,12.0,0.0,231,0,True,,0,Peking
+4265987,1,0,10.08,1.0,231,0,True,,0,Peking
+4285031,4,0,12.84,1.0,256,0,True,,0,NeuroIMAGE
+4383707,1,0,9.67,0.0,231,0,True,,0,Peking
+4475709,1,0,9.58,0.0,231,0,True,,0,Peking
+4529116,6,0,8.42,0.0,73,0,True,,0,OHSU
+4562206,5,0,7.91,0.0,171,0,True,,0,NYU
+4601682,3,0,11.02,0.0,119,0,True,,0,KKI
+4827048,5,0,13.22,0.0,171,0,True,,0,NYU
+4921428,1,0,9.58,1.0,231,0,True,,0,Peking
+5216908,3,0,10.82,1.0,147,0,True,,0,KKI
+5575344,1,0,13.75,1.0,231,0,True,,0,Peking
+5600820,1,0,11.92,0.0,231,0,True,,0,Peking
+5669389,1,0,13.75,1.0,231,0,True,,0,Peking
+6115230,4,0,19.39,1.0,256,0,True,,0,NeuroIMAGE
+6187322,1,0,9.92,0.0,231,0,True,,0,Peking
+6206397,5,0,11.56,0.0,171,0,True,,0,NYU
+6346605,3,0,10.69,1.0,119,0,True,,0,KKI
+6477085,1,0,13.0,1.0,231,0,True,,0,Peking
+6550938,1,0,11.5,1.0,230,0,True,,0,Peking
+6568351,5,0,8.1,0.0,171,0,True,,0,NYU
+6592761,6,0,7.583333333,1.0,73,0,True,,0,OHSU
+7011503,1,0,13.33,1.0,231,0,True,,0,Peking
+7093319,1,0,11.42,1.0,231,0,True,,0,Peking
+7129258,3,0,9.73,1.0,119,0,True,,0,KKI
+7135128,1,0,13.92,0.0,231,0,True,,0,Peking
+7339173,4,0,21.74,0.0,256,0,True,,0,NeuroIMAGE
+7407032,1,0,13.42,1.0,231,0,True,,0,Peking
+7415617,3,0,10.9,1.0,119,0,True,,0,KKI
+7774305,3,0,11.22,0.0,147,0,True,,0,KKI
+7947495,1,0,9.17,0.0,230,0,True,,0,Peking
+7994085,1,0,14.92,1.0,231,0,True,,0,Peking
+8064456,6,0,9.25,0.0,73,0,True,,0,OHSU
+8083695,3,0,8.62,1.0,119,0,True,,0,KKI
+8191384,1,0,13.42,1.0,231,0,True,,0,Peking
+8218392,6,0,8.333333333,1.0,73,0,True,,0,OHSU
+8263351,3,0,8.34,1.0,119,0,True,,0,KKI
+8328877,1,0,13.75,0.0,231,0,True,,0,Peking
+8409791,4,0,17.59,1.0,256,0,True,,0,NeuroIMAGE
+8415034,5,0,11.79,0.0,171,0,True,,0,NYU
+8432725,3,0,11.51,0.0,119,0,True,,0,KKI
+8628223,3,0,10.81,0.0,147,0,True,,0,KKI
+8658218,3,0,9.75,1.0,119,0,True,,0,KKI
+8692452,5,0,12.25,1.0,171,0,True,,0,NYU
+8834383,5,0,8.8,1.0,171,0,True,,0,NYU
+8838009,1,0,14.25,0.0,231,0,True,,0,Peking
+8991934,4,0,17.01,0.0,256,0,True,,0,NeuroIMAGE
+9093997,1,0,11.58,0.0,231,0,True,,0,Peking
+9221927,1,0,11.83,1.0,231,0,True,,0,Peking
+9499804,6,0,8.166666667,1.0,73,0,True,,0,OHSU
+9578631,1,0,14.33,1.0,231,0,True,,0,Peking
+9578663,5,0,8.26,0.0,171,0,True,,0,NYU
+9640133,1,0,13.75,1.0,231,0,True,,0,Peking
+9750701,5,0,10.74,1.0,171,0,True,,0,NYU
+9783279,1,0,12.75,0.0,231,0,True,,0,Peking
+9887336,1,0,11.33,1.0,231,0,True,,0,Peking
+9890726,1,0,9.25,0.0,231,0,True,,0,Peking
+9922944,3,0,10.3,1.0,147,0,True,,0,KKI
+9956994,4,0,18.02,0.0,256,0,True,,0,NeuroIMAGE
+10012,5,1,12.41,0.0,171,0,True,,1,NYU
+10013,5,1,9.55,1.0,171,0,True,,1,NYU
+10017,5,1,12.38,1.0,171,0,True,,1,NYU
+10018,5,1,11.54,1.0,171,0,True,,1,NYU
+10019,5,1,14.81,1.0,171,0,True,,1,NYU
+10020,5,1,8.37,0.0,171,0,True,,1,NYU
+10022,5,1,12.12,1.0,171,0,True,,1,NYU
+10025,5,1,8.75,1.0,171,0,True,,1,NYU
+10026,5,1,11.73,1.0,171,0,True,,1,NYU
+10029,5,1,13.09,0.0,171,0,True,,1,NYU
+10032,5,1,11.1,1.0,171,0,True,,1,NYU
+10037,5,1,10.9,1.0,171,0,True,,1,NYU
+10040,5,1,9.94,1.0,171,0,True,,1,NYU
+10042,5,1,10.65,1.0,171,0,True,,1,NYU
+10044,5,1,9.81,,171,0,True,,1,NYU
+10047,5,1,12.72,1.0,171,0,True,,1,NYU
+10048,5,1,14.95,1.0,171,0,True,,1,NYU
+10049,5,1,7.35,1.0,171,0,True,,1,NYU
+10050,5,1,17.43,1.0,171,0,True,,1,NYU
+10060,5,1,8.75,1.0,171,0,True,,1,NYU
+10064,5,1,15.9,1.0,171,0,True,,1,NYU
+10072,5,1,7.25,1.0,171,0,True,,1,NYU
+10073,5,1,14.46,1.0,171,0,True,,1,NYU
+10074,5,1,8.06,1.0,171,0,True,,1,NYU
+10078,5,1,8.19,1.0,171,0,True,,1,NYU
+10085,5,1,11.37,0.0,171,0,True,,1,NYU
+10086,5,1,15.83,1.0,171,0,True,,1,NYU
+10090,5,1,16.32,1.0,171,0,True,,1,NYU
+10091,5,1,8.93,1.0,171,0,True,,1,NYU
+10095,5,1,14.39,1.0,171,0,True,,1,NYU
+10101,5,1,14.2,1.0,171,0,True,,1,NYU
+10103,5,1,9.59,1.0,171,0,True,,1,NYU
+10109,5,1,16.08,1.0,171,0,True,,1,NYU
+10118,5,1,13.33,1.0,171,0,True,,1,NYU
+10126,5,1,9.7,1.0,171,0,True,,1,NYU
+20008,3,1,8.32,1.0,146,0,True,,1,KKI
+20010,3,1,8.39,1.0,146,0,True,,1,KKI
+20017,3,1,9.5,1.0,146,0,True,,1,KKI
+21002,5,1,11.72,1.0,170,0,True,,1,NYU
+21006,5,1,9.81,1.0,170,0,True,,1,NYU
+21008,5,1,11.28,1.0,170,0,True,,1,NYU
+21009,5,1,11.65,0.0,170,0,True,,1,NYU
+21013,5,1,7.51,1.0,170,0,True,,1,NYU
+21014,5,1,15.93,1.0,170,0,True,,1,NYU
+21015,5,1,9.3,1.0,170,0,True,,1,NYU
+21022,5,1,9.62,0.0,170,0,True,,1,NYU
+21023,5,1,8.11,1.0,170,0,True,,1,NYU
+21026,5,1,7.49,1.0,170,0,True,,1,NYU
+21030,5,1,10.74,1.0,170,0,True,,1,NYU
+21031,5,1,7.35,0.0,170,0,True,,1,NYU
+21032,5,1,8.84,0.0,170,0,True,,1,NYU
+21033,5,1,8.08,0.0,170,0,True,,1,NYU
+21035,5,1,13.65,1.0,170,0,True,,1,NYU
+21036,5,1,12.55,1.0,170,0,True,,1,NYU
+21039,5,1,7.56,1.0,170,0,True,,1,NYU
+21040,5,1,7.62,1.0,170,0,True,,1,NYU
+21042,5,1,9.42,1.0,170,0,True,,1,NYU
+21043,5,1,9.17,0.0,170,0,True,,1,NYU
+21044,5,1,7.74,1.0,170,0,True,,1,NYU
+21046,5,1,9.61,1.0,170,0,True,,1,NYU
+23000,6,1,10.42,0.0,72,0,True,,1,OHSU
+23002,6,1,10.67,1.0,72,0,True,,1,OHSU
+23004,6,1,9.33,1.0,72,0,True,,1,OHSU
+23012,6,1,11.33,0.0,72,0,True,,1,OHSU
+27003,4,1,17.54,1.0,255,0,True,,1,NeuroIMAGE
+27004,4,1,14.24,1.0,255,0,True,,1,NeuroIMAGE
+27007,4,1,16.92,1.0,256,0,True,,1,NeuroIMAGE
+27011,4,1,20.82,1.0,256,0,True,,1,NeuroIMAGE
+27018,4,1,19.08,1.0,255,0,True,,1,NeuroIMAGE
+27023,4,1,18.08,1.0,255,0,True,,1,NeuroIMAGE
+27028,4,1,14.94,1.0,256,0,True,,1,NeuroIMAGE
+27034,4,1,13.35,1.0,255,0,True,,1,NeuroIMAGE
+27037,4,1,17.74,1.0,256,0,True,,1,NeuroIMAGE
+27040,4,1,17.18,1.0,256,0,True,,1,NeuroIMAGE
+27042,4,1,16.72,1.0,256,0,True,,1,NeuroIMAGE
+1057962,5,1,8.78,1.0,171,0,True,,1,NYU
+1084283,6,1,11.0,1.0,73,0,True,,1,OHSU
+1094669,1,1,12.42,1.0,231,0,True,,1,Peking
+1099481,5,1,8.04,0.0,171,0,True,,1,NYU
+1108916,6,1,8.5,1.0,73,0,True,,1,OHSU
+1133221,1,1,12.33,1.0,231,0,True,,1,Peking
+1159908,1,1,15.08,1.0,231,0,True,,1,Peking
+1187766,5,1,12.79,1.0,171,0,True,,1,NYU
+1240299,1,1,9.5,1.0,231,0,True,,1,Peking
+1283494,5,1,8.61,1.0,171,0,True,,1,NYU
+1340333,6,1,7.416666667,0.0,73,0,True,,1,OHSU
+1341865,1,1,9.25,1.0,231,0,True,,1,Peking
+1356553,1,1,11.75,1.0,231,0,True,,1,Peking
+1399863,1,1,12.83,1.0,231,0,True,,1,Peking
+1411223,6,1,8.75,1.0,73,0,True,,1,OHSU
+1438162,4,1,11.85,0.0,256,0,True,,1,NeuroIMAGE
+1497055,5,1,8.56,1.0,171,0,True,,1,NYU
+1517240,5,1,10.06,1.0,171,0,True,,1,NYU
+1536593,6,1,8.583333333,0.0,73,0,True,,1,OHSU
+1541812,3,1,8.45,0.0,119,0,True,,1,KKI
+1577042,3,1,9.06,1.0,119,0,True,,1,KKI
+1585708,4,1,15.96,1.0,256,0,True,,1,NeuroIMAGE
+1623716,3,1,12.65,0.0,119,0,True,,1,KKI
+1628610,1,1,14.92,1.0,231,0,True,,1,Peking
+1643780,1,1,10.0,1.0,231,0,True,,1,Peking
+1743472,6,1,8.75,1.0,73,0,True,,1,OHSU
+1780174,5,1,11.18,1.0,171,0,True,,1,NYU
+1873761,3,1,10.36,0.0,119,0,True,,1,KKI
+1918630,5,1,7.55,1.0,171,0,True,,1,NYU
+1992284,5,1,7.26,1.0,171,0,True,,1,NYU
+2014113,3,1,10.35,1.0,119,0,True,,1,KKI
+2024999,1,1,10.33,1.0,230,0,True,,1,Peking
+2026113,3,1,12.99,0.0,119,0,True,,1,KKI
+2029723,4,1,16.5,1.0,256,0,True,,1,NeuroIMAGE
+2030383,5,1,13.56,1.0,171,0,True,,1,NYU
+2054310,6,1,8.416666667,1.0,73,0,True,,1,OHSU
+2054438,5,1,8.11,1.0,171,0,True,,1,NYU
+2071989,6,1,8.25,1.0,73,0,True,,1,OHSU
+2081148,3,1,9.43,0.0,119,0,True,,1,KKI
+2107638,5,1,10.41,1.0,171,0,True,,1,NYU
+2174595,1,1,9.83,1.0,231,0,True,,1,Peking
+2207418,1,1,13.17,1.0,231,0,True,,1,Peking
+2228148,1,1,13.75,1.0,231,0,True,,1,Peking
+2230510,5,1,9.17,1.0,171,0,True,,1,NYU
+2260910,5,1,12.07,1.0,171,0,True,,1,NYU
+2288903,6,1,7.416666667,1.0,73,0,True,,1,OHSU
+2292940,6,1,8.0,1.0,73,0,True,,1,OHSU
+2299519,3,1,11.89,1.0,119,0,True,,1,KKI
+2306976,5,1,11.53,1.0,171,0,True,,1,NYU
+2367157,1,1,12.08,1.0,231,0,True,,1,Peking
+2455205,6,1,7.5,1.0,73,0,True,,1,OHSU
+2497695,5,1,11.61,1.0,171,0,True,,1,NYU
+2535204,6,1,8.416666667,1.0,73,0,True,,1,OHSU
+2561174,6,1,8.666666667,1.0,73,0,True,,1,OHSU
+2570769,5,1,13.49,1.0,171,0,True,,1,NYU
+2571197,6,1,7.666666667,1.0,73,0,True,,1,OHSU
+2599965,1,1,14.0,1.0,230,0,True,,1,Peking
+2620872,6,1,8.916666667,1.0,73,0,True,,1,OHSU
+2682736,5,1,10.78,1.0,171,0,True,,1,NYU
+2741068,5,1,8.53,1.0,171,0,True,,1,NYU
+2780647,1,1,13.58,1.0,231,0,True,,1,Peking
+2950672,5,1,11.28,1.0,171,0,True,,1,NYU
+2950754,1,1,13.33,1.0,231,0,True,,1,Peking
+2961243,4,1,16.51,1.0,256,0,True,,1,NeuroIMAGE
+3048588,4,1,13.92,1.0,256,0,True,,1,NeuroIMAGE
+3052540,6,1,9.166666667,1.0,73,0,True,,1,OHSU
+3082137,4,1,17.93,1.0,256,0,True,,1,NeuroIMAGE
+3108222,4,1,13.33,1.0,256,0,True,,1,NeuroIMAGE
+3124419,1,1,8.75,1.0,230,0,True,,1,Peking
+3160561,3,1,11.95,1.0,147,0,True,,1,KKI
+3170319,3,1,9.52,0.0,119,0,True,,1,KKI
+3174224,5,1,8.49,1.0,171,0,True,,1,NYU
+3205761,1,1,14.58,1.0,231,0,True,,1,Peking
+3235580,5,1,8.61,0.0,171,0,True,,1,NYU
+3313497,1,1,9.33,1.0,230,0,True,,1,Peking
+3322144,4,1,17.5,1.0,256,0,True,,1,NeuroIMAGE
+3358877,6,1,8.5,0.0,73,0,True,,1,OHSU
+3378296,1,1,9.83,1.0,230,0,True,,1,Peking
+3433846,5,1,10.36,1.0,171,0,True,,1,NYU
+3449233,4,1,20.15,1.0,256,0,True,,1,NeuroIMAGE
+3457975,5,1,7.86,0.0,171,0,True,,1,NYU
+3466651,6,1,8.083333333,1.0,73,0,True,,1,OHSU
+3470141,6,1,8.5,1.0,71,0,True,,1,OHSU
+3519022,3,1,8.1,0.0,119,0,True,,1,KKI
+3520880,1,1,9.83,1.0,230,0,True,,1,Peking
+3542588,5,1,8.05,0.0,171,0,True,,1,NYU
+3560456,6,1,7.833333333,0.0,73,0,True,,1,OHSU
+3561920,1,1,13.75,1.0,231,0,True,,1,Peking
+3566449,4,1,17.78,1.0,256,0,True,,1,NeuroIMAGE
+3601861,5,1,9.24,0.0,171,0,True,,1,NYU
+3611827,3,1,9.08,1.0,119,0,True,,1,KKI
+3619797,5,1,7.49,1.0,171,0,True,,1,NYU
+3653737,5,1,9.38,1.0,171,0,True,,1,NYU
+3679455,5,1,11.97,1.0,171,0,True,,1,NYU
+3691107,1,1,9.67,1.0,231,0,True,,1,Peking
+3808273,4,1,14.25,1.0,256,0,True,,1,NeuroIMAGE
+3834703,1,1,12.92,1.0,230,0,True,,1,Peking
+3870624,1,1,11.0,1.0,231,0,True,,1,Peking
+3888614,4,1,16.8,1.0,256,0,True,,1,NeuroIMAGE
+3910672,1,1,10.08,1.0,231,0,True,,1,Peking
+3917422,3,1,8.19,1.0,119,0,True,,1,KKI
+3941358,4,1,18.2,1.0,256,0,True,,1,NeuroIMAGE
+3976121,1,1,11.0,1.0,231,0,True,,1,Peking
+3980079,4,1,19.15,1.0,256,0,True,,1,NeuroIMAGE
+3983607,1,1,9.67,1.0,231,0,True,,1,Peking
+4016887,6,1,9.083333333,1.0,73,0,True,,1,OHSU
+4053388,1,1,11.08,1.0,231,0,True,,1,Peking
+4075719,1,1,13.08,1.0,231,0,True,,1,Peking
+4095229,5,1,9.32,1.0,171,0,True,,1,NYU
+4095748,1,1,10.5,1.0,231,0,True,,1,Peking
+4116166,5,1,10.81,0.0,171,0,True,,1,NYU
+4154672,5,1,9.23,1.0,171,0,True,,1,NYU
+4187857,5,1,13.28,1.0,171,0,True,,1,NYU
+4221029,1,1,9.67,1.0,231,0,True,,1,Peking
+4239636,4,1,20.54,1.0,256,0,True,,1,NeuroIMAGE
+4241194,1,1,11.67,1.0,231,0,True,,1,Peking
+4362730,3,1,8.99,0.0,119,0,True,,1,KKI
+4919979,4,1,12.02,0.0,256,0,True,,1,NeuroIMAGE
+5045355,4,1,19.66,0.0,256,0,True,,1,NeuroIMAGE
+5164727,5,1,10.16,0.0,171,0,True,,1,NYU
+5971050,5,1,7.24,1.0,171,0,True,,1,NYU
+6383713,1,1,11.75,1.0,231,0,True,,1,Peking
+6453038,3,1,8.72,0.0,119,0,True,,1,KKI
+6953386,6,1,11.83333333,1.0,73,0,True,,1,OHSU
+7333005,6,1,9.0,1.0,73,0,True,,1,OHSU
+7504392,4,1,18.01,0.0,256,0,True,,1,NeuroIMAGE
+7591533,1,1,12.42,1.0,230,0,True,,1,Peking
+8337695,3,1,8.8,1.0,147,0,True,,1,KKI
+8697774,5,1,9.92,1.0,171,0,True,,1,NYU
+8915162,5,1,10.7,1.0,171,0,True,,1,NYU
+9002207,1,1,11.17,1.0,231,0,True,,1,Peking
+9326955,5,1,10.92,1.0,171,0,True,,1,NYU
+9744150,1,1,9.5,1.0,230,0,True,,1,Peking
+10005,5,2,11.92,1.0,171,0,True,,1,NYU
+10041,5,2,9.22,1.0,171,0,True,,1,NYU
+23003,6,2,7.67,1.0,72,0,True,,1,OHSU
+1208586,4,2,20.89,1.0,256,0,True,,1,NeuroIMAGE
+2074737,4,2,14.09,1.0,256,0,True,,1,NeuroIMAGE
+2876903,4,2,11.05,1.0,256,0,True,,1,NeuroIMAGE
+2929195,6,2,9.583333333,1.0,73,0,True,,1,OHSU
+3190461,4,2,19.88,1.0,256,0,True,,1,NeuroIMAGE
+3286474,6,2,8.083333333,0.0,73,0,True,,1,OHSU
+3310328,3,2,9.97,1.0,119,0,True,,1,KKI
+3559087,1,2,12.58,1.0,230,0,True,,1,Peking
+7446626,4,2,13.81,0.0,256,0,True,,1,NeuroIMAGE
+8387093,4,2,18.59,1.0,256,0,True,,1,NeuroIMAGE
+10001,5,3,11.17,0.0,171,0,True,,1,NYU
+10002,5,3,13.24,0.0,171,0,True,,1,NYU
+10007,5,3,11.41,0.0,171,0,True,,1,NYU
+10011,5,3,9.16,0.0,171,0,True,,1,NYU
+10015,5,3,11.21,1.0,171,0,True,,1,NYU
+10028,5,3,9.42,1.0,171,0,True,,1,NYU
+10030,5,3,12.41,1.0,171,0,True,,1,NYU
+10033,5,3,10.97,1.0,171,0,True,,1,NYU
+10035,5,3,8.95,1.0,171,0,True,,1,NYU
+10051,5,3,15.4,1.0,171,0,True,,1,NYU
+10056,5,3,15.63,1.0,171,0,True,,1,NYU
+10061,5,3,11.41,1.0,171,0,True,,1,NYU
+10062,5,3,16.14,1.0,171,0,True,,1,NYU
+10067,5,3,13.1,1.0,171,0,True,,1,NYU
+10071,5,3,14.09,1.0,171,0,True,,1,NYU
+10075,5,3,11.09,1.0,171,0,True,,1,NYU
+10081,5,3,15.81,0.0,171,0,True,,1,NYU
+10087,5,3,17.61,1.0,171,0,True,,1,NYU
+10096,5,3,14.94,1.0,171,0,True,,1,NYU
+10104,5,3,13.35,1.0,171,0,True,,1,NYU
+10106,5,3,11.82,1.0,171,0,True,,1,NYU
+10107,5,3,17.37,1.0,171,0,True,,1,NYU
+10108,5,3,17.15,0.0,171,0,True,,1,NYU
+10115,5,3,15.32,1.0,171,0,True,,1,NYU
+10116,5,3,16.77,1.0,171,0,True,,1,NYU
+10119,5,3,7.77,1.0,171,0,True,,1,NYU
+10129,5,3,8.39,0.0,171,0,True,,1,NYU
+21003,5,3,9.11,0.0,170,0,True,,1,NYU
+21010,5,3,15.69,1.0,170,0,True,,1,NYU
+21017,5,3,11.11,0.0,170,0,True,,1,NYU
+21021,5,3,15.03,1.0,170,0,True,,1,NYU
+21025,5,3,8.92,1.0,170,0,True,,1,NYU
+21027,5,3,10.43,0.0,170,0,True,,1,NYU
+21037,5,3,13.63,1.0,170,0,True,,1,NYU
+23007,6,3,11.08,1.0,72,0,True,,1,OHSU
+25002,7,3,17.03,1.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",1,Pittsburgh
+25008,7,3,15.9,1.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",1,Pittsburgh
+25012,7,3,15.04,0.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",1,Pittsburgh
+25014,7,3,13.72,1.0,118,0,False,"site with too few ADHD participants (Pittsburgh: 4, all inattentive type)",1,Pittsburgh
+1019436,3,3,12.98,1.0,147,0,True,,1,KKI
+1023964,5,3,8.29,1.0,171,0,True,,1,NYU
+1038415,1,3,14.92,1.0,230,0,True,,1,Peking
+1186237,1,3,13.92,1.0,231,0,True,,1,Peking
+1201251,1,3,12.33,1.0,230,0,True,,1,Peking
+1206380,6,3,9.166666667,1.0,73,0,True,,1,OHSU
+1208795,5,3,9.57,0.0,171,0,True,,1,NYU
+1282248,1,3,10.58,1.0,231,0,True,,1,Peking
+1471736,5,3,13.32,1.0,171,0,True,,1,NYU
+1511464,5,3,10.12,1.0,171,0,True,,1,NYU
+1552181,6,3,9.833333333,0.0,73,0,True,,1,OHSU
+1561488,1,3,10.92,1.0,231,0,True,,1,Peking
+1740607,5,3,10.26,0.0,171,0,True,,1,NYU
+1771270,1,3,14.42,1.0,231,0,True,,1,Peking
+1784368,1,3,8.92,1.0,230,0,True,,1,Peking
+1791543,1,3,9.33,0.0,231,0,True,,1,Peking
+1809715,1,3,13.5,1.0,231,0,True,,1,Peking
+1843546,1,3,14.08,1.0,231,0,True,,1,Peking
+1883688,1,3,9.08,0.0,230,0,True,,1,Peking
+1947991,1,3,9.42,1.0,231,0,True,,1,Peking
+1996183,3,3,11.04,1.0,147,0,True,,1,KKI
+2031422,1,3,10.92,1.0,231,0,True,,1,Peking
+2141250,1,3,12.83,1.0,231,0,True,,1,Peking
+2196753,1,3,10.33,1.0,231,0,True,,1,Peking
+2276801,1,3,13.0,1.0,231,0,True,,1,Peking
+2297413,5,3,11.06,1.0,171,0,True,,1,NYU
+2380326,1,3,9.58,0.0,230,0,True,,1,Peking
+2380967,1,3,10.0,1.0,230,0,True,,1,Peking
+2415970,6,3,8.583333333,1.0,73,0,True,,1,OHSU
+2505328,1,3,8.83,0.0,230,0,True,,1,Peking
+2524687,1,3,14.33,1.0,231,0,True,,1,Peking
+2529026,1,3,13.33,1.0,231,0,True,,1,Peking
+2559559,6,3,7.916666667,1.0,73,0,True,,1,OHSU
+2601519,1,3,13.83,1.0,231,0,True,,1,Peking
+2628237,1,3,13.0,0.0,230,0,True,,1,Peking
+2697768,1,3,12.58,1.0,231,0,True,,1,Peking
+2737106,1,3,14.17,1.0,231,0,True,,1,Peking
+2773205,5,3,8.38,0.0,171,0,True,,1,NYU
+2790141,6,3,9.0,0.0,73,0,True,,1,OHSU
+2821683,5,3,10.69,1.0,171,0,True,,1,NYU
+2845989,6,3,7.666666667,0.0,73,0,True,,1,OHSU
+2854839,5,3,9.17,1.0,171,0,True,,1,NYU
+2884672,1,3,12.83,1.0,231,0,True,,1,Peking
+2897046,1,3,9.17,0.0,231,0,True,,1,Peking
+2907951,1,3,16.0,1.0,231,0,True,,1,Peking
+2910270,1,3,13.83,1.0,231,0,True,,1,Peking
+2919220,1,3,13.58,1.0,231,0,True,,1,Peking
+2940712,1,3,13.08,1.0,231,0,True,,1,Peking
+2983819,5,3,12.28,0.0,171,0,True,,1,NYU
+2984158,1,3,14.17,1.0,231,0,True,,1,Peking
+2996531,5,3,12.62,1.0,171,0,True,,1,NYU
+3119327,3,3,10.15,1.0,147,0,True,,1,KKI
+3154996,3,3,11.65,1.0,119,0,True,,1,KKI
+3169448,1,3,11.0,1.0,230,0,True,,1,Peking
+3194757,1,3,12.92,1.0,231,0,True,,1,Peking
+3291029,1,3,14.83,1.0,231,0,True,,1,Peking
+3349205,5,3,10.21,0.0,171,0,True,,1,NYU
+3390312,1,3,10.33,1.0,231,0,True,,1,Peking
+3407871,1,3,13.33,1.0,230,0,True,,1,Peking
+3441455,5,3,9.26,1.0,171,0,True,,1,NYU
+3446674,1,3,14.58,1.0,231,0,True,,1,Peking
+3504058,1,3,13.17,1.0,230,0,True,,1,Peking
+3515506,4,3,18.8,1.0,256,0,True,,1,NeuroIMAGE
+3652932,6,3,7.666666667,1.0,73,0,True,,1,OHSU
+3672300,1,3,14.0,1.0,231,0,True,,1,Peking
+3677724,6,3,9.166666667,1.0,73,0,True,,1,OHSU
+3684229,6,3,8.833333333,0.0,73,0,True,,1,OHSU
+3712305,1,3,11.0,1.0,231,0,True,,1,Peking
+3767334,1,3,8.33,1.0,230,0,True,,1,Peking
+3803759,1,3,13.17,1.0,231,0,True,,1,Peking
+3827352,1,3,15.83,1.0,231,0,True,,1,Peking
+3856956,1,3,13.75,1.0,231,0,True,,1,Peking
+4006710,1,3,14.0,1.0,231,0,True,,1,Peking
+4028266,1,3,9.25,1.0,231,0,True,,1,Peking
+4055710,1,3,13.33,1.0,231,0,True,,1,Peking
+4060823,5,3,11.8,1.0,171,0,True,,1,NYU
+4072305,6,3,9.25,0.0,73,0,True,,1,OHSU
+4073815,1,3,9.83,1.0,231,0,True,,1,Peking
+4091983,1,3,12.17,0.0,231,0,True,,1,Peking
+4225073,1,3,10.33,1.0,231,0,True,,1,Peking
+4275075,3,3,10.5,0.0,119,0,True,,1,KKI
+4334113,1,3,14.58,1.0,231,0,True,,1,Peking
+5150328,1,3,15.92,0.0,231,0,True,,1,Peking
+5193577,1,3,9.0,0.0,231,0,True,,1,Peking
+5302451,6,3,11.33333333,1.0,73,0,True,,1,OHSU
+5993008,1,3,12.25,1.0,231,0,True,,1,Peking
+6500128,1,3,11.33,1.0,231,0,True,,1,Peking
+7253183,1,3,13.17,1.0,231,0,True,,1,Peking
+7390867,1,3,17.33,1.0,231,0,True,,1,Peking
+7689953,1,3,13.5,1.0,231,0,True,,1,Peking
+8009688,5,3,11.33,0.0,171,0,True,,1,NYU
+8278680,1,3,13.25,1.0,231,0,True,,1,Peking
+8463326,1,3,12.67,0.0,230,0,True,,1,Peking
+8720244,6,3,10.33333333,0.0,73,0,True,,1,OHSU
+9190596,1,3,12.5,1.0,230,0,True,,1,Peking
+9210521,1,3,9.25,1.0,231,0,True,,1,Peking
+9907452,5,3,9.98,1.0,171,0,True,,1,NYU

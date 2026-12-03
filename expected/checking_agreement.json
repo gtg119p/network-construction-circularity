@@ -1,0 +1,221 @@
+{
+ "incomplete": {
+  "checker_1": [],
+  "checker_2": []
+ },
+ "checker_vs_checker": {
+  "Q1": {
+   "n": 80,
+   "agreement": 0.9875,
+   "kappa": 0.7938144329896912
+  },
+  "Q2": {
+   "n": 77,
+   "agreement": 0.987012987012987,
+   "kappa": 0.9596224436287362
+  },
+  "Q3": {
+   "n": 61,
+   "agreement": 0.9344262295081968,
+   "kappa": 0.9005704971475144
+  },
+  "Q4": {
+   "n": 61,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "Q5": {
+   "n": 61,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "Q6": {
+   "n": 61,
+   "agreement": 0.9672131147540983,
+   "kappa": 0.7376344086021503
+  },
+  "Q7": {
+   "n": 61,
+   "agreement": 0.9016393442622951,
+   "kappa": 0.8501841997544003
+  },
+  "category": {
+   "n": 80,
+   "agreement": 0.9625,
+   "kappa": 0.9405204460966543
+  },
+  "counted": {
+   "n": 80,
+   "agreement": 0.975,
+   "kappa": 0.938814531548757
+  }
+ },
+ "model_vs_checker_1": {
+  "category": {
+   "n": 80,
+   "agreement": 0.6875,
+   "kappa": 0.5308468214872156
+  },
+  "counted": {
+   "n": 80,
+   "agreement": 0.775,
+   "kappa": 0.4975575715282625
+  }
+ },
+ "model_vs_checker_2": {
+  "category": {
+   "n": 80,
+   "agreement": 0.6875,
+   "kappa": 0.5356396563733458
+  },
+  "counted": {
+   "n": 80,
+   "agreement": 0.75,
+   "kappa": 0.4567062818336162
+  }
+ },
+ "model_vs_consensus": {
+  "category": {
+   "n": 77,
+   "agreement": 0.7012987012987013,
+   "kappa": 0.5497076023391814
+  },
+  "counted": {
+   "n": 77,
+   "agreement": 0.7662337662337663,
+   "kappa": 0.49081557678177823
+  }
+ },
+ "category_A": {
+  "n": 36,
+  "confirmed_A_checker_1": 32,
+  "confirmed_A_checker_2": 31,
+  "confirmed_A_both": 31,
+  "Q7_checker_1": {
+   "feature selection": 16,
+   "other recognized leakage": 11,
+   "network construction": 8,
+   "": 1
+  },
+  "Q7_checker_2": {
+   "feature selection": 14,
+   "other recognized leakage": 10,
+   "network construction": 9,
+   "": 2,
+   "not applicable": 1
+  }
+ },
+ "by_stratum": {
+  "A": {
+   "n": 36,
+   "checker_1_categories": {
+    "A": 32,
+    "C": 1,
+    "not eligible": 1,
+    "unclear": 1,
+    "not counted": 1
+   },
+   "checker_2_categories": {
+    "A": 31,
+    "not eligible": 2,
+    "unclear": 2,
+    "not counted": 1
+   },
+   "consensus_categories": {
+    "A": 31,
+    "disagree": 2,
+    "not eligible": 1,
+    "unclear": 1,
+    "not counted": 1
+   }
+  },
+  "B": {
+   "n": 15,
+   "checker_1_categories": {
+    "B": 9,
+    "not counted": 3,
+    "A": 3
+   },
+   "checker_2_categories": {
+    "B": 9,
+    "not counted": 3,
+    "A": 3
+   },
+   "consensus_categories": {
+    "B": 9,
+    "not counted": 3,
+    "A": 3
+   }
+  },
+  "C": {
+   "n": 2,
+   "checker_1_categories": {
+    "B": 1,
+    "A": 1
+   },
+   "checker_2_categories": {
+    "C": 1,
+    "A": 1
+   },
+   "consensus_categories": {
+    "disagree": 1,
+    "A": 1
+   }
+  },
+  "no (initial assessment only)": {
+   "n": 10,
+   "checker_1_categories": {
+    "not counted": 8,
+    "A": 1,
+    "B": 1
+   },
+   "checker_2_categories": {
+    "not counted": 8,
+    "A": 1,
+    "B": 1
+   },
+   "consensus_categories": {
+    "not counted": 8,
+    "A": 1,
+    "B": 1
+   }
+  },
+  "no (repeated assessment)": {
+   "n": 10,
+   "checker_1_categories": {
+    "not counted": 6,
+    "C": 2,
+    "not eligible": 1,
+    "A": 1
+   },
+   "checker_2_categories": {
+    "not counted": 6,
+    "C": 2,
+    "not eligible": 1,
+    "A": 1
+   },
+   "consensus_categories": {
+    "not counted": 6,
+    "C": 2,
+    "not eligible": 1,
+    "A": 1
+   }
+  },
+  "unresolved": {
+   "n": 7,
+   "checker_1_categories": {
+    "A": 6,
+    "B": 1
+   },
+   "checker_2_categories": {
+    "A": 6,
+    "B": 1
+   },
+   "consensus_categories": {
+    "A": 6,
+    "B": 1
+   }
+  }
+ },
+ "minutes_per_study_median": null
+}

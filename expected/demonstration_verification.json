@@ -1,0 +1,249 @@
+{
+ "n_per_group": {
+  "NC": 35,
+  "EMCI": 34,
+  "LMCI": 34,
+  "AD": 29
+ },
+ "P05": {
+  "edges_per_subject_mean": {
+   "NC": 104.9,
+   "EMCI": 213.7,
+   "LMCI": 64.5,
+   "AD": 383.9
+  },
+  "template_majority_edges": {
+   "NC": 109,
+   "EMCI": 213,
+   "LMCI": 66,
+   "AD": 391
+  },
+  "template_strict_edges": {
+   "NC": 78,
+   "EMCI": 187,
+   "LMCI": 48,
+   "AD": 335
+  },
+  "jaccard_within_mean": 0.8825,
+  "jaccard_within_min": 0.7557,
+  "jaccard_between_mean": 0.002,
+  "jaccard_between_max": 0.0063,
+  "n_pairs_within": 2123,
+  "n_pairs_between": 6523,
+  "loso_acc": 1.0,
+  "kfold5x10_acc_mean": 1.0,
+  "kfold5x10_acc_sd": 0.0,
+  "perm_true": 1.0,
+  "perm_null_mean": 0.24984090909090906,
+  "perm_p": 0.000999000999000999,
+  "perm_n": 1000,
+  "own_sec_k_by_true_group": {
+   "k": {
+    "NC": 105,
+    "EMCI": 214,
+    "LMCI": 65,
+    "AD": 384
+   },
+   "loso_acc": 0.3181818181818182
+  },
+  "own_sec_k_label_free": {
+   "k": {
+    "NC": 184,
+    "EMCI": 184,
+    "LMCI": 184,
+    "AD": 184
+   },
+   "loso_acc": 0.25
+  }
+ },
+ "K2800": {
+  "edges_per_subject_mean": {
+   "NC": 2788.2,
+   "EMCI": 2792.2,
+   "LMCI": 2795.9,
+   "AD": 2793.9
+  },
+  "template_majority_edges": {
+   "NC": 2789,
+   "EMCI": 2784,
+   "LMCI": 2788,
+   "AD": 2804
+  },
+  "template_strict_edges": {
+   "NC": 2715,
+   "EMCI": 2711,
+   "LMCI": 2723,
+   "AD": 2721
+  },
+  "jaccard_within_mean": 0.9823,
+  "jaccard_within_min": 0.972,
+  "jaccard_between_mean": 0.0383,
+  "jaccard_between_max": 0.0451,
+  "n_pairs_within": 2123,
+  "n_pairs_between": 6523,
+  "loso_acc": 1.0,
+  "kfold5x10_acc_mean": 1.0,
+  "kfold5x10_acc_sd": 0.0,
+  "perm_true": 1.0,
+  "perm_null_mean": 0.24970454545454543,
+  "perm_p": 0.000999000999000999,
+  "perm_n": 1000,
+  "own_sec_k_by_true_group": {
+   "k": {
+    "NC": 2788,
+    "EMCI": 2792,
+    "LMCI": 2796,
+    "AD": 2794
+   },
+   "loso_acc": 0.3106060606060606
+  },
+  "own_sec_k_label_free": {
+   "k": {
+    "NC": 2792,
+    "EMCI": 2792,
+    "LMCI": 2792,
+    "AD": 2792
+   },
+   "loso_acc": 0.3106060606060606
+  }
+ },
+ "BC_K2800": {
+  "n_monotone_unc": 7,
+  "n_monotone_fdr": 7,
+  "nodes": [
+   {
+    "roi": 167,
+    "name": "Frontal Pole",
+    "means": [
+     2613.4,
+     480.0,
+     186.5,
+     13.3
+    ],
+    "cv": [
+     0.0158,
+     0.0454,
+     0.0397,
+     0.0448
+    ],
+    "worst_p": 3.2070645289996174e-65,
+    "q": 6.414129057999235e-63
+   },
+   {
+    "roi": 45,
+    "name": "Left Thalamus",
+    "means": [
+     1080.6,
+     211.1,
+     45.3,
+     0.0
+    ],
+    "cv": [
+     0.0384,
+     0.0621,
+     0.0639,
+     null
+    ],
+    "worst_p": 2.4390521068401057e-64,
+    "q": 2.4390521068401057e-62
+   },
+   {
+    "roi": 36,
+    "name": "Cerebellar Tonsil",
+    "means": [
+     925.2,
+     55.3,
+     40.2,
+     8.7
+    ],
+    "cv": [
+     0.0253,
+     0.039,
+     0.0803,
+     0.0354
+    ],
+    "worst_p": 6.560464049390677e-33,
+    "q": 4.373642699593785e-31
+   },
+   {
+    "roi": 91,
+    "name": "Superior Frontal Gyrus",
+    "means": [
+     496.0,
+     414.8,
+     278.2,
+     150.6
+    ],
+    "cv": [
+     0.0465,
+     0.0201,
+     0.0264,
+     0.0164
+    ],
+    "worst_p": 4.93667257037538e-29,
+    "q": 2.46833628518769e-27
+   },
+   {
+    "roi": 24,
+    "name": "Planum Temporale",
+    "means": [
+     544.6,
+     401.5,
+     337.9,
+     256.9
+    ],
+    "cv": [
+     0.0252,
+     0.0685,
+     0.0364,
+     0.0069
+    ],
+    "worst_p": 9.087223414225478e-19,
+    "q": 3.634889365690191e-17
+   },
+   {
+    "roi": 166,
+    "name": "Lateral Occipital Cortex",
+    "means": [
+     732.2,
+     240.7,
+     61.2,
+     53.2
+    ],
+    "cv": [
+     0.0121,
+     0.0158,
+     0.0621,
+     0.0359
+    ],
+    "worst_p": 5.5916151871859675e-15,
+    "q": 1.863871729061989e-13
+   },
+   {
+    "roi": 143,
+    "name": "Middle Temporal Gyrus",
+    "means": [
+     390.6,
+     368.7,
+     348.6,
+     29.9
+    ],
+    "cv": [
+     0.022,
+     0.0258,
+     0.0471,
+     0.0607
+    ],
+    "worst_p": 3.266057308123958e-08,
+    "q": 9.331592308925595e-07
+   }
+  ],
+  "active_nodes": 200,
+  "median_within_cv_pct_all_active_nodes": {
+   "NC": 3.3,
+   "EMCI": 3.5,
+   "LMCI": 3.8,
+   "AD": 2.7
+  }
+ }
+}

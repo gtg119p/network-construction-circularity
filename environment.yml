@@ -1,0 +1,22 @@
+name: network-construction-circularity
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - pandas=2.3.3
+  - matplotlib-base=3.11.0
+  - pillow=12.3.0
+  - openpyxl=3.1.5
+  - requests=2.34.2
+  - libopenblas=0.3.33=openmp*
+  - joblib=1.6.0
+  - threadpoolctl=3.6.0
+  - texttable=1.7.0
+  - pip
+  - pip:
+      - scikit-learn==1.9.0
+      - narwhals==2.24.0
+      - igraph==1.0.0
+      - pypdfium2==5.9.0

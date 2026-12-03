@@ -1,0 +1,201 @@
+ROI no.,x,y,z,ROI name
+1,-41,-83,1,  Lateral Occipital Cortex
+2,-51,-59,22,  Angular Gyrus
+3,13,-63,23,  Precuneous Cortex
+4,-38,-12,-3,  Insular Cortex
+5,-7,48,7,  Paracingulate Gyrus
+6,8,-34,46,  Cingulate Gyrus
+7,54,-46,40,  Angular Gyrus
+8,-41,-19,53,  Precentral Gyrus
+9,-20,-60,-27,Left Cerebellum
+10,42,-53,-34,Cerebellar Tonsil
+11,-59,-28,-4,  Superior Temporal Gyrus
+12,27,61,-3,  Frontal Pole
+13,2,14,48,  Paracingulate Gyrus
+14,52,-53,22,  Angular Gyrus
+15,13,15,-8,  Subcallosal Cortex
+16,-50,-64,-6,  Lateral Occipital Cortex
+17,45,11,31,  Precentral Gyrus
+18,11,-18,8,  Right Thalamus
+19,-11,-65,22,  Precuneous Cortex
+20,-34,21,1,  Insular Cortex
+21,-10,-36,68,  Postcentral Gyrus
+22,6,45,5,  Cingulate Gyrus
+23,-43,43,13,  Frontal Pole
+24,-60,-25,15,  Planum Temporale
+25,44,43,14,  Frontal Pole
+26,43,-72,-12,  Lateral Occipital Cortex
+27,-31,-3,-33,  Parahippocampal Gyrus
+28,29,-32,62,  Postcentral Gyrus
+29,0,-15,34,  Cingulate Gyrus
+30,2,-26,-37,  Brain-Stem
+31,29,-53,59,  Superior Parietal Lobule
+32,42,12,-38,  Temporal Pole
+33,-58,-42,25,  Supramarginal Gyrus
+34,-46,10,31,  Middle Frontal Gyrus
+35,40,-3,10,  Insular Cortex
+36,-41,-51,-35,Cerebellar Tonsil
+37,-14,-30,0,  Left Thalamus
+38,41,26,37,  Middle Frontal Gyrus
+39,61,-40,-9,  Middle Temporal Gyrus
+40,1,35,23,  Cingulate Gyrus
+41,29,-38,-33,Cerebellar Tonsil
+42,-29,52,-14,  Frontal Pole
+43,-40,8,-40,  Temporal Pole
+44,13,-93,1,  Occipital Pole
+45,-9,-16,9,  Left Thalamus
+46,1,-37,31,  Cingulate Gyrus
+47,-15,15,-4,  Left Caudate
+48,18,-32,-3,  Parahippocampal Gyrus
+49,61,-19,-17,  Middle Temporal Gyrus
+50,-29,-5,57,  Precentral Gyrus
+51,-1,41,-13,  Frontal Medial Cortex
+52,-7,-44,-40,  Brain-Stem
+53,44,32,-11,  Frontal Orbital Cortex
+54,-7,-85,24,  Cuneal Cortex
+55,0,18,32,  Cingulate Gyrus
+56,-53,-49,41,  Supramarginal Gyrus
+57,-29,33,-16,  Frontal Orbital Cortex
+58,1,-51,14,  Precuneous Cortex
+59,36,20,3,  Insular Cortex
+60,42,-18,53,  Precentral Gyrus
+61,-40,22,41,  Middle Frontal Gyrus
+62,33,-29,-17,  Temporal Fusiform Cortex
+63,-44,-51,-20,  Inferior Temporal Gyrus
+64,28,1,56,  Middle Frontal Gyrus
+65,12,-43,67,  Postcentral Gyrus
+66,61,-15,11,  Planum Temporale
+67,-29,3,3,  Left Putamen
+68,0,-19,-9,  Brain-Stem
+69,59,-42,10,  Supramarginal Gyrus
+70,-12,-69,5,  Intracalcarine Cortex
+71,29,26,-16,  Frontal Orbital Cortex
+72,-58,-13,-17,  Middle Temporal Gyrus
+73,-44,3,47,  Precentral Gyrus
+74,-45,35,-9,  Frontal Orbital Cortex
+75,30,57,14,  Frontal Pole
+76,-9,-32,45,  Cingulate Gyrus
+77,16,-78,-30,Pyramis
+78,-42,15,-29,  Temporal Pole
+79,0,2,41,  Cingulate Gyrus
+80,-38,-69,-33, Inferior Semi-Lunar Lobule
+81,13,-76,38,  Precuneous Cortex
+82,-44,-65,39,  Lateral Occipital Cortex
+83,46,9,-11,  Temporal Pole
+84,-14,7,13,  Left Caudate
+85,46,-71,15,  Lateral Occipital Cortex
+86,8,-42,-38,  Brain-Stem
+87,36,-11,-27,  Temporal Fusiform Cortex
+88,-59,-6,25,  Postcentral Gyrus
+89,7,-72,5,  Intracalcarine Cortex
+90,-18,-14,69,  Precentral Gyrus
+91,0,54,25,  Superior Frontal Gyrus
+92,-20,-5,-17,  Left Amygdala
+93,40,-41,48,  Superior Parietal Lobule
+94,13,1,16,  Right Caudate
+95,-27,14,55,  Middle Frontal Gyrus
+96,-30,-34,61,  Postcentral Gyrus
+97,-35,-80,25,  Lateral Occipital Cortex
+98,59,1,25,  Precentral Gyrus
+99,-59,-47,-9,  Middle Temporal Gyrus
+100,47,-51,-18,  Inferior Temporal Gyrus
+101,-52,-2,-29,  Middle Temporal Gyrus
+102,35,-85,9,  Lateral Occipital Cortex
+103,-29,-38,-31,Cerebellar Tonsil
+104,-10,64,13,  Frontal Pole
+105,17,-54,2,  Lingual Gyrus
+106,27,36,41,  Frontal Pole
+107,54,-27,-1,  Superior Temporal Gyrus
+108,-7,-91,1,  Occipital Pole
+109,1,58,-8,  Frontal Pole
+110,30,8,-20,  Temporal Pole
+111,1,-22,67,  Precentral Gyrus
+112,-30,14,-18,  Frontal Orbital Cortex
+113,42,51,-6,  Frontal Pole
+114,-27,-72,40,  Lateral Occipital Cortex
+115,43,3,49,  Precentral Gyrus
+116,-57,-27,36,  Supramarginal Gyrus
+117,-57,-47,8,  Middle Temporal Gyrus
+118,20,-57,-26,Dentate
+119,55,7,5,  Central Opercular Cortex
+120,-19,-79,-32,Pyramis
+121,-41,-11,12,  Central Opercular Cortex
+122,-29,-36,-12,  Parahippocampal Gyrus
+123,0,-13,51,  Precentral Gyrus
+124,27,46,-15,  Frontal Pole
+125,-31,40,33,  Frontal Pole
+126,35,-71,-31,Tuber
+127,30,20,51,  Middle Frontal Gyrus
+128,60,-29,25,  Parietal Operculum Cortex
+129,-45,1,-15,  Planum Polare
+130,0,-1,-10,Hypothalamus
+131,-27,-91,11,  Occipital Pole
+132,29,-66,46,  Lateral Occipital Cortex
+133,-10,49,39,  Frontal Pole
+134,23,-11,67,  Precentral Gyrus
+135,14,16,6,  Right Caudate
+136,-15,-64,55,  Lateral Occipital Cortex
+137,40,-9,-5,  Insular Cortex
+138,21,-68,-12,  Occipital Fusiform Gyrus
+139,10,65,9,  Frontal Pole
+140,54,-1,-27,  Middle Temporal Gyrus
+141,-50,25,8,  Inferior Frontal Gyrus
+142,17,-88,21,  Occipital Pole
+143,52,-60,0,  Middle Temporal Gyrus
+144,51,30,4,  Inferior Frontal Gyrus
+145,-32,-19,-19,  Parahippocampal Gyrus
+146,-57,-9,4,  Heschl's Gyrus (includes H1 and H2)
+147,-9,-73,40,  Precuneous Cortex
+148,1,-3,4,  Right Thalamus
+149,-1,33,44,  Superior Frontal Gyrus
+150,-47,-70,11,  Lateral Occipital Cortex
+151,-45,29,25,  Middle Frontal Gyrus
+152,1,-55,-13,Declive
+153,57,-6,-9,  Superior Temporal Gyrus
+154,-52,-12,39,  Postcentral Gyrus
+155,20,-10,-17,  Right Hippocampus
+156,-35,-52,49,  Superior Parietal Lobule
+157,53,-10,38,  Postcentral Gyrus
+158,-22,-90,-13,  Occipital Fusiform Gyrus
+159,-37,-76,-16,  Occipital Fusiform Gyrus
+160,-1,22,-9,  Subcallosal Cortex
+161,10,3,65,  Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)
+162,-10,-42,-25,  Brain-Stem
+163,9,-62,55,  Precuneous Cortex
+164,51,23,20,  Inferior Frontal Gyrus
+165,-55,9,17,  Inferior Frontal Gyrus
+166,44,-63,38,  Lateral Occipital Cortex
+167,-27,54,22,  Frontal Pole
+168,32,46,27,  Frontal Pole
+169,-42,51,-4,  Frontal Pole
+170,32,-76,30,  Lateral Occipital Cortex
+171,-44,-36,47,  Supramarginal Gyrus
+172,27,-48,-14,  Temporal Occipital Fusiform Cortex
+173,-9,21,59,  Superior Frontal Gyrus
+174,-2,-53,38,  Precuneous Cortex
+175,30,-86,-12,  Occipital Fusiform Gyrus
+176,0,-61,-35, Inferior Semi-Lunar Lobule
+177,-15,-73,-11,  Lingual Gyrus
+178,26,3,-1,  Right Putamen
+179,-14,-51,-2,  Lingual Gyrus
+180,55,-27,43,  Supramarginal Gyrus
+181,45,15,-24,  Temporal Pole
+182,-9,2,65,  Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)
+183,-28,59,4,  Frontal Pole
+184,-48,7,2,  Central Opercular Cortex
+185,43,-23,15,  Heschl's Gyrus (includes H1 and H2)
+186,12,45,45,  Frontal Pole
+187,13,23,59,  Superior Frontal Gyrus
+188,-20,-51,64,  Superior Parietal Lobule
+189,-28,-56,-14,  Temporal Occipital Fusiform Cortex
+190,15,-32,-22,  Parahippocampal Gyrus
+191,-23,32,46,  Superior Frontal Gyrus
+192,-2,-75,-24,Pyramis
+193,14,58,28,  Frontal Pole
+194,0,-29,-19,  Brain-Stem
+195,8,-85,-13,  Lingual Gyrus
+196,-47,16,-12,  Temporal Pole
+197,-5,-51,57,  Precuneous Cortex
+198,30,1,-37,  Temporal Fusiform Cortex
+199,-16,-28,-20,  Parahippocampal Gyrus
+200,-44,-29,14,  Parietal Operculum Cortex

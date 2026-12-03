@@ -1,0 +1,119 @@
+{
+ "search_date": "2026-09-25",
+ "pred": {
+  "records": 1178,
+  "per_query": {
+   "graph_clf": 564,
+   "conn_clf": 22,
+   "ec_clf": 625
+  },
+  "abstract_included": 447,
+  "exclusions_second_reviewed": 731,
+  "reinstated": 82,
+  "to_fulltext": 529,
+  "fulltext": 525,
+  "abstract_only": 4,
+  "author_library": 206,
+  "assessed_fulltext": 525,
+  "described_construction_and_validation": 428,
+  "no_first_pass_reply": 6,
+  "flagged_or_unresolved_verified": 177,
+  "unflagged_eligible": 258,
+  "control_sample": 67,
+  "confirmed": {
+   "A": 36,
+   "B": 85,
+   "C": 2,
+   "total": 123
+  },
+  "confirmed_in_controls": 2,
+  "unresolved": [
+   "39877891",
+   "37306031",
+   "36699521",
+   "33244628",
+   "42002208",
+   "26888621",
+   "38499956"
+  ],
+  "control_positive_rate": [
+   0.029850746268656716,
+   0.0036357307269043954,
+   0.10370750764755461
+  ],
+  "estimated_missed_in_unsampled_unflagged": [
+   5.7,
+   0.7,
+   19.8
+  ],
+  "step_types_confirmed": {
+   "node_definition": 39,
+   "mask_template_or_consensus": 40,
+   "edge_or_threshold_selection": 39,
+   "other": 5
+  },
+  "step_types_A": {
+   "node_definition": 13,
+   "edge_or_threshold_selection": 13,
+   "mask_template_or_consensus": 10
+  },
+  "retest_first_pass": {
+   "n": 47,
+   "construction_agreement": 0.894,
+   "construction_kappa": 0.694,
+   "pooled_agreement": 0.979,
+   "pooled_kappa": 0.953
+  },
+  "unflagged_not_sampled": 191,
+  "note": "sets defined under the corrected quote check; control 40050534 became flagged after the correction and is counted with the flagged set",
+  "sources": {
+   "PubMed Central or Europe PMC": 289,
+   "open or text-mining copies (CrossRef, Unpaywall, Semantic Scholar)": 30,
+   "author library": 206
+  }
+ },
+ "circ": {
+  "records": 612,
+  "per_query": {
+   "circular_analysis": 69,
+   "data_leakage_neuro": 83,
+   "leakage_ml": 368,
+   "featsel_bias": 97
+  },
+  "abstract_addressed": 229,
+  "screen_failed_excluded": 2,
+  "exclusions_second_reviewed": 381,
+  "reinstated": 52,
+  "to_fulltext": 281,
+  "fulltext": 273,
+  "abstract_only": 8,
+  "verified": 19,
+  "identifies": [
+   "40193128",
+   "42742790"
+  ],
+  "screen_failed_excluded_on_title": 2
+ },
+ "abstract_only": {
+  "pred": {
+   "28274168": "no",
+   "31705494": "not reviewed",
+   "33342398": "not reviewed",
+   "35229706": "not reviewed"
+  },
+  "circ": {
+   "15702197": false,
+   "16113770": false,
+   "22724295": false,
+   "30372648": false,
+   "32842937": false,
+   "40274518": false,
+   "42463394": false,
+   "42779736": false
+  },
+  "circ_no_abstract": [
+   "40274518",
+   "42463394"
+  ]
+ }
+}

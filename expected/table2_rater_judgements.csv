@@ -1,0 +1,37 @@
+key,Study,rA,rB,judgeA,judgeB
+lit_36219346,Agrawal et al. (2022),unclear,unclear,construction,construction
+lit_39070191,Azarmi et al. (2023),A,A,other recognised leakage,other recognised leakage
+lit_29867424,Cui et al. (2018),A,A,feature selection,feature selection
+lit_35524072,De Filippi et al. (2022a),A,A,construction,construction
+lit_36072710,De Filippi et al. (2022b),A,A,construction,construction
+lit_32361946,Dong et al. (2020),A,A,construction,construction
+lit_23671641,Fekete et al. (2013),A,A,other recognised leakage,other recognised leakage
+lit_36006883,Ge et al. (2023),A,A,other recognised leakage,other recognised leakage
+lit_29515348,Geng et al. (2018),A,A,construction,construction
+lit_39319502,Guo et al. (2025),A,A,feature selection,feature selection
+lit_40556132,Guo et al. (2025),A,A,feature selection,feature selection
+lit_28077184,Iwabuchi and Palaniyappan (2017),A,A,feature selection,feature selection
+lit_35277565,Jitsuishi and Yamaguchi (2022),A,A,feature selection,feature selection
+lit_35707703,Khatri and Kwon (2022),A,unclear,feature selection,feature selection
+lit_25907414,Khazaee et al. (2015),A,A,other recognised leakage,other recognised leakage
+lit_24595922,Li et al. (2014),A,A,feature selection,feature selection
+lit_40050534,Li et al. (2025),A,A,feature selection,feature selection
+lit_40589802,Liu et al. (2025),A,A,feature selection,feature selection
+lit_29163095,Luo et al. (2017),A,A,feature selection,feature selection
+lit_34280873,Lyu et al. (2021),A,A,feature selection,feature selection
+lit_30425631,Moghimi et al. (2018),A,A,construction,construction
+lit_38562286,Normand et al. (2024),A,A,other recognised leakage,other recognised leakage
+lit_40596050,Qin et al. (2025),not eligible,not eligible,–,–
+lit_36329777,Savanth et al. (2022),A,A,construction,construction
+lit_23501047,Scheller et al. (2013),A,A,feature selection,construction
+lit_42743951,Shen et al. (2026),not counted,not counted,other recognised leakage,not applicable
+lit_38166747,Sunil et al. (2024),A,A,other recognised leakage,other recognised leakage
+lit_36435399,Wang et al. (2023),A,A,construction,construction
+lit_35180634,Yang et al. (2022),A,A,feature selection,feature selection
+lit_22434239,Young et al. (2012),C,not eligible,feature selection,–
+lit_42606763,Yousefi and Daliri (2026),A,A,other recognised leakage,other recognised leakage
+lit_33040258,Yu et al. (2021),A,A,other recognised leakage,other recognised leakage
+lit_39442439,Zamanzadeh et al. (2024),A,A,other recognised leakage,other recognised leakage
+lit_34421570,Zhang et al. (2021),A,A,other recognised leakage,other recognised leakage
+lit_25328915,Zhou et al. (2013),A,A,feature selection,feature selection
+lit_33316392,Zhuang et al. (2021),A,A,feature selection,feature selection

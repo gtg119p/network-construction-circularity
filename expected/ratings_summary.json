@@ -1,0 +1,164 @@
+{
+ "n_checked": 80,
+ "strata_sizes": {
+  "A": 36,
+  "B": 85,
+  "C": 2,
+  "unresolved": 7,
+  "no (repeated assessment)": 107,
+  "no (initial assessment only)": 191
+ },
+ "rater_rater": {
+  "Q1": {
+   "n": 80,
+   "agreement": 0.9875,
+   "kappa": 0.7938144329896912
+  },
+  "Q2": {
+   "n": 77,
+   "agreement": 0.987012987012987,
+   "kappa": 0.9596224436287362
+  },
+  "Q3": {
+   "n": 61,
+   "agreement": 0.9344262295081968,
+   "kappa": 0.9005704971475144
+  },
+  "Q4": {
+   "n": 61,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "Q5": {
+   "n": 61,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "Q6": {
+   "n": 61,
+   "agreement": 0.9672131147540983,
+   "kappa": 0.7376344086021503
+  },
+  "Q7": {
+   "n": 61,
+   "agreement": 0.9016393442622951,
+   "kappa": 0.8501841997544003
+  },
+  "category": {
+   "n": 80,
+   "agreement": 0.9625,
+   "kappa": 0.9405204460966543
+  },
+  "counted": {
+   "n": 80,
+   "agreement": 0.975,
+   "kappa": 0.938814531548757
+  }
+ },
+ "model_vs_A": {
+  "category": {
+   "n": 80,
+   "agreement": 0.6875,
+   "kappa": 0.5308468214872156
+  },
+  "counted": {
+   "n": 80,
+   "agreement": 0.775,
+   "kappa": 0.4975575715282625
+  }
+ },
+ "model_vs_B": {
+  "category": {
+   "n": 80,
+   "agreement": 0.6875,
+   "kappa": 0.5356396563733458
+  },
+  "counted": {
+   "n": 80,
+   "agreement": 0.75,
+   "kappa": 0.4567062818336162
+  }
+ },
+ "model_vs_consensus": {
+  "category": {
+   "n": 77,
+   "agreement": 0.7012987012987013,
+   "kappa": 0.5497076023391814
+  },
+  "counted": {
+   "n": 77,
+   "agreement": 0.7662337662337663,
+   "kappa": 0.49081557678177823
+  }
+ },
+ "agreed_n": 77,
+ "consensus_counts": {
+  "pooled": 56,
+  "not counted": 18,
+  "not eligible": 2,
+  "unclear": 1
+ },
+ "consensus_pooled_model_not": 12,
+ "consensus_notpooled_model_pooled": 5,
+ "unclear_either": 2,
+ "full_text_all": true,
+ "A_confirmed_both": 31,
+ "A_q7_both": {
+  "feature selection | feature selection": 13,
+  "other recognized leakage | other recognized leakage": 10,
+  "network construction | network construction": 7,
+  "feature selection | network construction": 1
+ },
+ "estimate": {
+  "A": 85.3,
+  "B": 71.6,
+  "C": 22.4,
+  "not counted": 235.0,
+  "not eligible": 12.2,
+  "unclear": 1.5,
+  "pooled": 179.3
+ },
+ "estimate_ci95": {
+  "A": [
+   48.3,
+   133.6
+  ],
+  "B": [
+   35.5,
+   120.1
+  ],
+  "C": [
+   0.5,
+   54.0
+  ],
+  "pooled": [
+   126.1,
+   240.3
+  ],
+  "unclear": [
+   0.0,
+   4.0
+  ]
+ },
+ "bootstrap": 5000,
+ "table2_selection": {
+  "construction": [
+   "35524072",
+   "36072710",
+   "32361946",
+   "29515348",
+   "30425631",
+   "36329777",
+   "36435399"
+  ],
+  "feature selection": [
+   "28077184",
+   "34280873"
+  ],
+  "other recognised leakage": [
+   "25907414",
+   "38166747"
+  ]
+ },
+ "ratings_round": "redone with full texts"
+}
