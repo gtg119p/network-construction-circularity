@@ -58,7 +58,7 @@ to it):
 |---|---|---|---|
 | Networks as constructed and controls | `python demonstration/18_verify_demonstration.py --data-root ADNI_DIR` | `demonstration_verification.json` | 2 min |
 | Construction settings | `python demonstration/20_threshold_sweep.py --data-root ADNI_DIR --receipt demonstration_verification.json` | `threshold_sweep_demonstration.json` | 2 min (8 processes) |
-| Additional controls and baselines | `OMP_NUM_THREADS=4 python demonstration/19_additional_analyses.py --data-root ADNI_DIR` | `additional_analyses.json` | 10 min |
+| Additional controls and baselines | `OMP_NUM_THREADS=4 python demonstration/19_additional_analyses.py --data-root ADNI_DIR` | `additional_analyses.json` | 9 min |
 | Figure 1 | `python demonstration/15_fig_circularity.py` | `figure1_circularity.png`, `.svg` | < 1 min |
 | Figure 4 | `python demonstration/16_fig_evidence.py --data-root ADNI_DIR --receipt demonstration_verification.json` | `figure4_evidence.png` | < 1 min |
 | Figure 5 | `python demonstration/21_fig_threshold_sweep.py --sweep threshold_sweep_demonstration.json` | `figure5_threshold_sweep.png` | < 1 min |

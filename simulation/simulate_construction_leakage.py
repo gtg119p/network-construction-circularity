@@ -29,8 +29,8 @@ similarity (labels shuffled, networks fixed; 200 permutations); Diagnostic 2 is 
 coefficient of variation of node out-degree relative to that of each participant's own-data network (lam = 0).
 The within-fold networks differ between folds, so for that construction both diagnostics are computed on the
 label-free networks.
-Label permutation (labels shuffled, networks not rebuilt), for the label-stratified construction with d = 0 at
-lam = 0, 0.1, 0.3 and 1.0 in the first five samples: template matching under leave-one-out (200 permutations) and
+Label permutation (labels shuffled, networks not rebuilt), for the leaky construction (label-stratified, before
+the split) with d = 0 at lam = 0, 0.1, 0.3 and 1.0 in the first five samples: template matching under leave-one-out (200 permutations) and
 logistic regression on one stratified 5-fold split (100 permutations).
 
 Usage: python simulate_construction_leakage.py --reps 20 --workers 8 --out sim_results.json
